@@ -1,5 +1,15 @@
 [
   {
+    "date": "November 28, 2026",
+    "datePtBR": "28 de novembro de 2026",
+    "items": [
+      "**Army Forge update translated:** 149 rule descriptions were updated across Grimdark Future, Grimdark Future Firefight, Age of Fantasy, Skirmish and Regiments. The condition `as long as they haven't moved during their activation` is now `as long as they haven't activated and moved during their activation` (also in the improved versions and in the wounds-from-non-spell rolls), matching the latest API wording. Warfleets had no changes."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge traduzida:** 149 descrições de regras foram atualizadas em Grimdark Future, Grimdark Future Firefight, Age of Fantasy, Skirmish e Regiments. A condição `desde que não tenham se movido durante sua ativação` agora é `desde que não tenham ativado e se movido durante sua ativação` (também nas versões aprimoradas e nas rolagens de ferimentos que não vêm de magia), acompanhando a redação mais recente da API. Warfleets não teve alterações."
+    ]
+  },
+  {
     "date": "November 26, 2026",
     "datePtBR": "26 de novembro de 2026",
     "items": [

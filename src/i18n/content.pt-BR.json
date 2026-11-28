@@ -9,7 +9,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 3,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "gff"
       },
       "rules": {
@@ -39,7 +39,7 @@
         },
         "1TMBPe40kx2b": {
           "name": "Encobrimento em Combate",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
         },
         "2atvlmICQSCV": {
           "name": "Destemido",
@@ -287,7 +287,7 @@
         },
         "cgCroTrOmiv-": {
           "name": "Vínculo de Colmeia",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "CK9TIa7vdehO": {
           "name": "Aura de Fúria",
@@ -323,11 +323,11 @@
         },
         "kiXI7plPE_mK": {
           "name": "Vínculo de Colmeia Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Vínculo de Colmeia, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Vínculo de Colmeia, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "LbpquFUyGSZ7": {
           "name": "Valoroso",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "nLQCr5OiSlYz": {
           "name": "Conjurador de Grupo",
@@ -355,7 +355,7 @@
         },
         "TbjUdR-OJZPw": {
           "name": "Valoroso Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "WNMH1ZiQXSz-": {
           "name": "Canalizador de Magia",
@@ -523,7 +523,7 @@
         },
         "eXtrmDIR9dEp": {
           "name": "Defesa Versátil",
-          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
+          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham ativado e se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
         },
         "gnpURIvLqjw9": {
           "name": "Devoto",
@@ -595,7 +595,7 @@
         },
         "_tP0jExjizvc": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "-eXDDTCrrQ6n": {
           "name": "Esquiva",
@@ -611,7 +611,7 @@
         },
         "4mB0rwGnMVgJ": {
           "name": "Atrelado à Mudança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "7-nw0-TRmYAv": {
           "name": "Guardião Aprimorado",
@@ -631,7 +631,7 @@
         },
         "95k3zdp_EzoN": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "AB3FAl-SEUYP": {
           "name": "Aura de Imparável em Combate",
@@ -647,7 +647,7 @@
         },
         "COaU7nmOC6VG": {
           "name": "Atrelado à Mudança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "D7ChSWl5R2We": {
           "name": "Guardião",
@@ -707,7 +707,7 @@
         },
         "okU8qW-h2rau": {
           "name": "Encobrimento à Distância",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
         },
         "ozCLWcof36wD": {
           "name": "Ataque e Fuga",
@@ -895,7 +895,7 @@
         },
         "2hXA8X1Xlrmc": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "2xUH_d7T_Zfv": {
           "name": "Assédio",
@@ -931,7 +931,7 @@
         },
         "QjUvdTBYv0Nd": {
           "name": "Nascido das Trevas",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "R4q13TqqwTPC": {
           "name": "Aura de Visor de Mira Aprimorado",
@@ -963,11 +963,11 @@
         },
         "yaEXlHySt7no": {
           "name": "Nascido das Trevas Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Nascido das Trevas, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Nascido das Trevas (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Nascido das Trevas, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Nascido das Trevas (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "YMQxz2ssYCBj": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "amQphBHWOeJs": {
           "name": "Aura de Rápido",
@@ -987,7 +987,7 @@
         },
         "gD2_znglqhNw": {
           "name": "Firme",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "HJtyt929ob_Q": {
           "name": "Aura de Ignora Cobertura ao Atirar",
@@ -1003,15 +1003,15 @@
         },
         "rMKm6JKLIxgn": {
           "name": "Firme Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "UBOoMTJY8qfD": {
           "name": "Protegido Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "zTfg9msVpfJ0": {
           "name": "Protegido",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "-6osYnOq7DGV": {
           "name": "Contra-Ataque em Combate Corpo a Corpo",
@@ -1179,7 +1179,7 @@
         },
         "4NMqPbqMvE4C": {
           "name": "Manter a Linha Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "55Si47u6jTtb": {
           "name": "Bônus de Entrincheirado",
@@ -1215,7 +1215,7 @@
         },
         "Sdcb8VAeTxji": {
           "name": "Manter a Linha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "wHfLIdlnEQ1a": {
           "name": "Entrincheirado",
@@ -1307,15 +1307,15 @@
         },
         "Anx9Iim2k-Ws": {
           "name": "Proteção Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "Lz_ncVgCX5R8": {
           "name": "Cavaleiro Nato",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "rUzMGpacephz": {
           "name": "Cavaleiro Nato Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Cavaleiro Nato, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Cavaleiro Nato (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Cavaleiro Nato, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Cavaleiro Nato (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "wnEVftbtVtw5": {
           "name": "Aura de Cavaleiro Nato Aprimorado",
@@ -1323,7 +1323,7 @@
         },
         "zu6H7MyN3f8U": {
           "name": "Proteção",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "0Z-OGtDpajc3": {
           "name": "Evasão Aterrada",
@@ -1347,11 +1347,11 @@
         },
         "eYZyOr9wu0jr": {
           "name": "Névoa da Máquina Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Névoa da Máquina, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Névoa da Máquina (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Névoa da Máquina, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Névoa da Máquina (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "S8IZt-d0Sgwk": {
           "name": "Névoa da Máquina",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que as atirem ou carreguem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que as atirem ou carreguem sofrem -1 nas rolagens para acertar."
         },
         "s5A-Pvdby0wT": {
           "name": "Olhos Cibernéticos",
@@ -1371,7 +1371,7 @@
         },
         "x0gFQEwammM_": {
           "name": "Endurecido em Batalha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "B1i8BBWNU3L0": {
           "name": "Feroz Aprimorado",
@@ -1547,7 +1547,7 @@
         },
         "DkFg1ochRDYR": {
           "name": "Operativo Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Operativo Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Operativo Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Operativo Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Operativo Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "DXab0T1mtWak": {
           "name": "Aura de Operativo Sombrio Aprimorado",
@@ -1555,15 +1555,15 @@
         },
         "xgtq7JJUEwfA": {
           "name": "Operativo Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "-aKAI5i_wXbf": {
           "name": "Equipamento de Segurança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Equipamento de Segurança, eles sempre recebem +1 nas rolagens de Defesa de Equipamento de Segurança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Equipamento de Segurança, eles sempre recebem +1 nas rolagens de Defesa de Equipamento de Segurança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "2naIlnOv22Ls": {
           "name": "Equipamento de Segurança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "h7dMwwRg46QD": {
           "name": "Aura de Equipamento de Segurança Aprimorado",
@@ -1603,7 +1603,7 @@
         },
         "df-9jrAw7ytM": {
           "name": "Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "j_GcHkWDO1HP": {
           "name": "Estocada em Combate Corpo a Corpo",
@@ -1627,7 +1627,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "asZsQqR_73or": {
           "name": "Combatente Versátil Aprimorado",
@@ -7553,7 +7553,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 2,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "gf"
       },
       "rules": {
@@ -7571,7 +7571,7 @@
         },
         "_tP0jExjizvc": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "-05w6vRgH2k9": {
           "name": "Aura de Dilacerante em Combate",
@@ -7651,7 +7651,7 @@
         },
         "1TMBPe40kx2b": {
           "name": "Encobrimento em Combate",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
         },
         "21dbpSjSDeOY": {
           "name": "Guerreiro do Clã",
@@ -7675,7 +7675,7 @@
         },
         "2hXA8X1Xlrmc": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "2xUH_d7T_Zfv": {
           "name": "Assédio",
@@ -7711,7 +7711,7 @@
         },
         "4mB0rwGnMVgJ": {
           "name": "Atrelado à Mudança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "4NiNnvh-brLp": {
           "name": "Aura de Ignora Cobertura ao Atirar",
@@ -7719,7 +7719,7 @@
         },
         "4NMqPbqMvE4C": {
           "name": "Manter a Linha Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "4Q1owB6yNFz1": {
           "name": "Amplificador de Magia",
@@ -7831,7 +7831,7 @@
         },
         "95k3zdp_EzoN": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "97aE8SunQBTq": {
           "name": "Purga",
@@ -7903,7 +7903,7 @@
         },
         "Anx9Iim2k-Ws": {
           "name": "Proteção Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "anyZ2FHtdAVO": {
           "name": "Combatente de Ataque e Fuga",
@@ -8007,7 +8007,7 @@
         },
         "cgCroTrOmiv-": {
           "name": "Vínculo de Colmeia",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "CJ2mI46Tp-al": {
           "name": "Alcance Extra",
@@ -8023,7 +8023,7 @@
         },
         "COaU7nmOC6VG": {
           "name": "Atrelado à Mudança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "CQes0mDvF4bV": {
           "name": "PA (Penetração de Armadura)",
@@ -8063,7 +8063,7 @@
         },
         "df-9jrAw7ytM": {
           "name": "Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "DHH5wUzR-hlM": {
           "name": "Aura de Nascido do Sangue Aprimorado",
@@ -8139,7 +8139,7 @@
         },
         "eXtrmDIR9dEp": {
           "name": "Defesa Versátil",
-          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
+          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham ativado e se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
         },
         "EYbEdB0ST9lf": {
           "name": "Aura de Feroz Aprimorado",
@@ -8151,7 +8151,7 @@
         },
         "eYZyOr9wu0jr": {
           "name": "Névoa da Máquina Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Névoa da Máquina, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Névoa da Máquina (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Névoa da Máquina, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Névoa da Máquina (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "F_1wfmpAyYwT": {
           "name": "Autodestruição",
@@ -8215,7 +8215,7 @@
         },
         "gD2_znglqhNw": {
           "name": "Firme",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "GgPKQ4tKFRIC": {
           "name": "Desajeitado",
@@ -8395,7 +8395,7 @@
         },
         "kiXI7plPE_mK": {
           "name": "Vínculo de Colmeia Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Vínculo de Colmeia, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Vínculo de Colmeia, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "kpuEyaul7J3Z": {
           "name": "Reposicionamento por Emboscada",
@@ -8439,7 +8439,7 @@
         },
         "LbpquFUyGSZ7": {
           "name": "Valoroso",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "Ldhtmr4H8b6G": {
           "name": "Lento",
@@ -8475,7 +8475,7 @@
         },
         "Lz_ncVgCX5R8": {
           "name": "Cavaleiro Nato",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "m4BLeFXB-kOb": {
           "name": "Aura de Guerrilha Aprimorado",
@@ -8603,7 +8603,7 @@
         },
         "okU8qW-h2rau": {
           "name": "Encobrimento à Distância",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
         },
         "OOowoGdbpTCn": {
           "name": "Aura de Evasivo",
@@ -8683,7 +8683,7 @@
         },
         "QjUvdTBYv0Nd": {
           "name": "Nascido das Trevas",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "ql-dzbuQgTT4": {
           "name": "Predador Aprimorado",
@@ -8775,7 +8775,7 @@
         },
         "rMKm6JKLIxgn": {
           "name": "Firme Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "rMMd0maHg-AZ": {
           "name": "Marca de Indireto",
@@ -8799,7 +8799,7 @@
         },
         "rUzMGpacephz": {
           "name": "Cavaleiro Nato Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Cavaleiro Nato, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Cavaleiro Nato (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Cavaleiro Nato, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Cavaleiro Nato (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "rVZfbTlIyt7L": {
           "name": "Aura de Atirador de Ataque e Fuga",
@@ -8815,7 +8815,7 @@
         },
         "S8IZt-d0Sgwk": {
           "name": "Névoa da Máquina",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que as atirem ou carreguem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que as atirem ou carreguem sofrem -1 nas rolagens para acertar."
         },
         "s97hkNZ91jnd": {
           "name": "Bônus de Sombrio Aprimorado",
@@ -8823,7 +8823,7 @@
         },
         "Sdcb8VAeTxji": {
           "name": "Manter a Linha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "sGmLaPbLpSvT": {
           "name": "Agente Inquisitorial",
@@ -8871,7 +8871,7 @@
         },
         "TbjUdR-OJZPw": {
           "name": "Valoroso Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "Tdyu4Tn-rFN6": {
           "name": "Aura de Batedor",
@@ -8907,7 +8907,7 @@
         },
         "UBOoMTJY8qfD": {
           "name": "Protegido Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "UEYz0htkjsxv": {
           "name": "Aura de Feito de Velocidade",
@@ -9095,7 +9095,7 @@
         },
         "yaEXlHySt7no": {
           "name": "Nascido das Trevas Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Nascido das Trevas, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Nascido das Trevas (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Nascido das Trevas, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Nascido das Trevas (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "YfecqBW3YoNG": {
           "name": "Fortificado Aprimorado",
@@ -9111,7 +9111,7 @@
         },
         "YMQxz2ssYCBj": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "ynbkYi-zak_C": {
           "name": "Bônus de Regeneração",
@@ -9147,7 +9147,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ZHykLbU6nUWl": {
           "name": "Procriação",
@@ -9187,11 +9187,11 @@
         },
         "zTfg9msVpfJ0": {
           "name": "Protegido",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "zu6H7MyN3f8U": {
           "name": "Proteção",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "zVconc6Qb-g9": {
           "name": "Impacto Pesado",
@@ -17007,7 +17007,7 @@
         "armyId": "qtuyeoRfXKlNflK0",
         "gameSystem": 4,
         "book": "Wood Elves",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "aof"
       },
       "rules": {
@@ -17033,7 +17033,7 @@
         },
         "_tP0jExjizvc": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "-05w6vRgH2k9": {
           "name": "Aura de Dilacerante em Combate",
@@ -17113,7 +17113,7 @@
         },
         "1TMBPe40kx2b": {
           "name": "Encobrimento em Combate",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
         },
         "2_ZDkK-pfpQz": {
           "name": "Guerreiro Real Aprimorado",
@@ -17133,7 +17133,7 @@
         },
         "2hXA8X1Xlrmc": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "2qrLBSm3trGM": {
           "name": "Velocidade Aterrada",
@@ -17181,11 +17181,11 @@
         },
         "4mB0rwGnMVgJ": {
           "name": "Atrelado à Mudança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "4NMqPbqMvE4C": {
           "name": "Manter a Linha Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "4Q1owB6yNFz1": {
           "name": "Amplificador de Magia",
@@ -17193,7 +17193,7 @@
         },
         "4rzxsYvWU9Ge": {
           "name": "Véu Selvagem",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "5bc5xNmd5M14": {
           "name": "Nobre",
@@ -17301,7 +17301,7 @@
         },
         "95k3zdp_EzoN": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "97aE8SunQBTq": {
           "name": "Purga",
@@ -17369,7 +17369,7 @@
         },
         "Anx9Iim2k-Ws": {
           "name": "Proteção Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "anyZ2FHtdAVO": {
           "name": "Combatente de Ataque e Fuga",
@@ -17405,7 +17405,7 @@
         },
         "B2JtpsnBmE7N": {
           "name": "Espírito Empíreo",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "B5RGOPajK6Lr": {
           "name": "Aura de Combatente Preciso",
@@ -17481,7 +17481,7 @@
         },
         "COaU7nmOC6VG": {
           "name": "Atrelado à Mudança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "CQes0mDvF4bV": {
           "name": "PA (Penetração de Armadura)",
@@ -17513,7 +17513,7 @@
         },
         "df-9jrAw7ytM": {
           "name": "Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "DhLjIDRrWz6-": {
           "name": "Carga Perfurante",
@@ -17577,7 +17577,7 @@
         },
         "eXtrmDIR9dEp": {
           "name": "Defesa Versátil",
-          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
+          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham ativado e se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
         },
         "EYbEdB0ST9lf": {
           "name": "Aura de Feroz Aprimorado",
@@ -17613,7 +17613,7 @@
         },
         "fdufdlkSe5d4": {
           "name": "Espírito Empíreo Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "FF5ddXgx75lI": {
           "name": "Assalto",
@@ -17641,7 +17641,7 @@
         },
         "gD2_znglqhNw": {
           "name": "Firme",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "GgPKQ4tKFRIC": {
           "name": "Desajeitado",
@@ -17789,7 +17789,7 @@
         },
         "KbbLvs-sSSPi": {
           "name": "Bênção Angelical Aprimorada",
-          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "KdgwlPb8LuD2": {
           "name": "Rápido",
@@ -17845,7 +17845,7 @@
         },
         "LbpquFUyGSZ7": {
           "name": "Valoroso",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "Ldhtmr4H8b6G": {
           "name": "Lento",
@@ -17897,7 +17897,7 @@
         },
         "mCYGI3sU3jKI": {
           "name": "Bênção Angelical",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não se moveram durante sua ativação neste round, ele é ignorado em 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado em 6+."
         },
         "MEAjk171GPmF": {
           "name": "Brutal",
@@ -18033,7 +18033,7 @@
         },
         "okU8qW-h2rau": {
           "name": "Encobrimento à Distância",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
         },
         "OOowoGdbpTCn": {
           "name": "Aura de Evasivo",
@@ -18121,7 +18121,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -18181,7 +18181,7 @@
         },
         "rMKm6JKLIxgn": {
           "name": "Firme Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "rMMd0maHg-AZ": {
           "name": "Marca de Indireto",
@@ -18213,7 +18213,7 @@
         },
         "Sdcb8VAeTxji": {
           "name": "Manter a Linha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "sH-AvEKrwe98": {
           "name": "Golpe de Recuo",
@@ -18265,7 +18265,7 @@
         },
         "TbjUdR-OJZPw": {
           "name": "Valoroso Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "Tdyu4Tn-rFN6": {
           "name": "Aura de Batedor",
@@ -18289,7 +18289,7 @@
         },
         "UBOoMTJY8qfD": {
           "name": "Protegido Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "UEYz0htkjsxv": {
           "name": "Aura de Feito de Velocidade",
@@ -18481,7 +18481,7 @@
         },
         "YMQxz2ssYCBj": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "ymrWMYEn2noy": {
           "name": "Aura de Combatente Versátil",
@@ -18517,7 +18517,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ZHykLbU6nUWl": {
           "name": "Procriação",
@@ -18541,11 +18541,11 @@
         },
         "zTfg9msVpfJ0": {
           "name": "Protegido",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "zu6H7MyN3f8U": {
           "name": "Proteção",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "zUTRifMzhyrR": {
           "name": "Bestial Aprimorado",
@@ -23922,7 +23922,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "aofs"
       },
       "rules": {
@@ -23964,7 +23964,7 @@
         },
         "2hXA8X1Xlrmc": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "3FeiOe3krHMa": {
           "name": "Aeronave",
@@ -23980,7 +23980,7 @@
         },
         "4rzxsYvWU9Ge": {
           "name": "Véu Selvagem",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "5L4WYDhAN6bU": {
           "name": "Defesa Aterrada",
@@ -24164,7 +24164,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -24220,7 +24220,7 @@
         },
         "YMQxz2ssYCBj": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "ywXKQKPOLjTF": {
           "name": "Estandarte",
@@ -24276,11 +24276,11 @@
         },
         "_tP0jExjizvc": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "4mB0rwGnMVgJ": {
           "name": "Atrelado à Mudança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "8zBpM3Wjey08": {
           "name": "Aura de Combatente Imprevisível",
@@ -24288,11 +24288,11 @@
         },
         "95k3zdp_EzoN": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "COaU7nmOC6VG": {
           "name": "Atrelado à Mudança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ePlgVfji1dy6": {
           "name": "Aura de Inabalável",
@@ -24300,7 +24300,7 @@
         },
         "eXtrmDIR9dEp": {
           "name": "Defesa Versátil",
-          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
+          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham ativado e se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
         },
         "j93FkLXMCk8v": {
           "name": "Inabalável",
@@ -24316,7 +24316,7 @@
         },
         "okU8qW-h2rau": {
           "name": "Encobrimento à Distância",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
         },
         "oZewV0wGuebE": {
           "name": "Aura de Encobrimento à Distância",
@@ -24364,7 +24364,7 @@
         },
         "1TMBPe40kx2b": {
           "name": "Encobrimento em Combate",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
         },
         "27DHOeVHMwrj": {
           "name": "Matador",
@@ -24780,7 +24780,7 @@
         },
         "gD2_znglqhNw": {
           "name": "Firme",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "GgPKQ4tKFRIC": {
           "name": "Desajeitado",
@@ -24796,7 +24796,7 @@
         },
         "rMKm6JKLIxgn": {
           "name": "Firme Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "sngB_5QsJLaW": {
           "name": "Carga Precisa",
@@ -24804,11 +24804,11 @@
         },
         "UBOoMTJY8qfD": {
           "name": "Protegido Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "zTfg9msVpfJ0": {
           "name": "Protegido",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "8haZ36fXvnzn": {
           "name": "Aura de Furtividade",
@@ -24844,7 +24844,7 @@
         },
         "B2JtpsnBmE7N": {
           "name": "Espírito Empíreo",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "bcByy3kGe34w": {
           "name": "Etéreo",
@@ -24856,7 +24856,7 @@
         },
         "fdufdlkSe5d4": {
           "name": "Espírito Empíreo Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "O2Cd7OibBBA5": {
           "name": "Sem Retirada",
@@ -25032,7 +25032,7 @@
         },
         "4NMqPbqMvE4C": {
           "name": "Manter a Linha Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "eU6uz90H82Sw": {
           "name": "Alcance Estendido de Bônus",
@@ -25056,15 +25056,15 @@
         },
         "LbpquFUyGSZ7": {
           "name": "Valoroso",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "Sdcb8VAeTxji": {
           "name": "Manter a Linha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "TbjUdR-OJZPw": {
           "name": "Valoroso Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "XWsun1sjt2ql": {
           "name": "Bônus de Corrida Rápida",
@@ -25080,7 +25080,7 @@
         },
         "Anx9Iim2k-Ws": {
           "name": "Proteção Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "E8tvOAPUp2lA": {
           "name": "Bônus de Bênção Angelical Aprimorada",
@@ -25088,7 +25088,7 @@
         },
         "KbbLvs-sSSPi": {
           "name": "Bênção Angelical Aprimorada",
-          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "M6r8eZ54PXbo": {
           "name": "Bônus de Combatente Versátil",
@@ -25096,7 +25096,7 @@
         },
         "mCYGI3sU3jKI": {
           "name": "Bênção Angelical",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não se moveram durante sua ativação neste round, ele é ignorado em 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado em 6+."
         },
         "N0JRcI01vSBT": {
           "name": "Morte",
@@ -25108,7 +25108,7 @@
         },
         "zu6H7MyN3f8U": {
           "name": "Proteção",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "6uuhxngLr8N7": {
           "name": "Aura de Legião Real Aprimorada",
@@ -25260,7 +25260,7 @@
         },
         "df-9jrAw7ytM": {
           "name": "Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "jdxaM66DHbMQ": {
           "name": "Destrutivo",
@@ -25268,7 +25268,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "h_TEDAiM7Cy-": {
           "name": "Bucaneiro",
@@ -25384,7 +25384,7 @@
         },
         "9NrhGurKS7I8": {
           "name": "Névoa Sombria",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem/carregarem contra eles recebem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem/carregarem contra eles recebem -1 nas rolagens para acertar."
         },
         "KTetx0KIX3i-": {
           "name": "Marca de Matador",
@@ -25392,7 +25392,7 @@
         },
         "lwze7IEEFK8Q": {
           "name": "Névoa Sombria Aprimorada",
-          "description": "Se a maioria dos modelos nesta unidade tiver Névoa Sombria, os inimigos que os atacarem sempre recebem -1 nas rolagens para acertar de Névoa Sombria (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Névoa Sombria, os inimigos que os atacarem sempre recebem -1 nas rolagens para acertar de Névoa Sombria (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "Qlz-D_4zfEEh": {
           "name": "Aura de Névoa Sombria Aprimorada",
@@ -25420,7 +25420,7 @@
         },
         "x0gFQEwammM_": {
           "name": "Endurecido em Batalha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "58bWJyFqRsC3": {
           "name": "Assalto da União",
@@ -25456,7 +25456,7 @@
         },
         "XUtLjcGZG6Vn": {
           "name": "Tenaz",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "yMqhP2haFe5A": {
           "name": "Aura de Tenaz Aprimorado",
@@ -25464,7 +25464,7 @@
         },
         "yTzMAhBLKKzA": {
           "name": "Tenaz Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Tenaz, eles sempre recebem +1 nas rolagens de Defesa de Tenaz (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Tenaz, eles sempre recebem +1 nas rolagens de Defesa de Tenaz (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "0ia0aPl7hE0t": {
           "name": "Equipamento Exótico",
@@ -29897,7 +29897,7 @@
         "armyId": "TjNtGnCDVts3l3ER",
         "gameSystem": 6,
         "book": "War Disciples",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "aofr",
         "collections": [
           {
@@ -30146,7 +30146,7 @@
         },
         "2hXA8X1Xlrmc": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, unidades inimigas que atirarem ou carregarem contra ela sempre sofrem -4\"/-2\" no alcance ao mirar neles por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "3FeiOe3krHMa": {
           "name": "Aeronave",
@@ -30162,7 +30162,7 @@
         },
         "4rzxsYvWU9Ge": {
           "name": "Véu Selvagem",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "5L4WYDhAN6bU": {
           "name": "Defesa Aterrada",
@@ -30354,7 +30354,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -30410,7 +30410,7 @@
         },
         "YMQxz2ssYCBj": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem escolhidos como alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" no alcance, até um mínimo de 6\"."
         },
         "ywXKQKPOLjTF": {
           "name": "Estandarte",
@@ -30486,11 +30486,11 @@
         },
         "_tP0jExjizvc": {
           "name": "Encoberto",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "4mB0rwGnMVgJ": {
           "name": "Atrelado à Mudança",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "8zBpM3Wjey08": {
           "name": "Aura de Combatente Imprevisível",
@@ -30498,11 +30498,11 @@
         },
         "95k3zdp_EzoN": {
           "name": "Encoberto Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Encoberto, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Encoberto (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "COaU7nmOC6VG": {
           "name": "Atrelado à Mudança Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Atrelado à Mudança, inimigos que a atacarem sempre sofrem -1 nas rolagens para acertar por Atrelado à Mudança (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ePlgVfji1dy6": {
           "name": "Aura de Inabalável",
@@ -30510,7 +30510,7 @@
         },
         "eXtrmDIR9dEp": {
           "name": "Defesa Versátil",
-          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
+          "description": "Quando uma unidade em que a maioria dos modelos tem esta regra for atacada, desde que não tenham ativado e se movido durante sua ativação neste round, escolha um efeito: a unidade recebe +1 nas rolagens de Defesa, ou as unidades inimigas sofrem -1 nas rolagens de acerto contra ela. Observação: você pode escolher um efeito diferente a cada vez que a unidade for atacada."
         },
         "j93FkLXMCk8v": {
           "name": "Inabalável",
@@ -30534,7 +30534,7 @@
         },
         "okU8qW-h2rau": {
           "name": "Encobrimento à Distância",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando for alvo de uma unidade inimiga para tiro, essa unidade inimiga sofre -4\" de alcance, até um mínimo de 6\"."
         },
         "oZewV0wGuebE": {
           "name": "Aura de Encobrimento à Distância",
@@ -30586,7 +30586,7 @@
         },
         "1TMBPe40kx2b": {
           "name": "Encobrimento em Combate",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de carga por uma unidade inimiga, essa unidade inimiga sofre -2\" de alcance, para um mínimo de 6\"."
         },
         "27DHOeVHMwrj": {
           "name": "Matador",
@@ -31058,7 +31058,7 @@
         },
         "gD2_znglqhNw": {
           "name": "Firme",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "GgPKQ4tKFRIC": {
           "name": "Desajeitado",
@@ -31074,7 +31074,7 @@
         },
         "rMKm6JKLIxgn": {
           "name": "Firme Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Firme, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "sngB_5QsJLaW": {
           "name": "Carga Precisa",
@@ -31082,11 +31082,11 @@
         },
         "UBOoMTJY8qfD": {
           "name": "Protegido Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Protegido, a unidade sempre recebe +1 nas rolagens de Defesa dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "zTfg9msVpfJ0": {
           "name": "Protegido",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Defesa desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "8haZ36fXvnzn": {
           "name": "Aura de Furtividade",
@@ -31126,7 +31126,7 @@
         },
         "B2JtpsnBmE7N": {
           "name": "Espírito Empíreo",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, unidades inimigas que atirarem nela ou a carregarem sofrem -1 nas rolagens para acertar."
         },
         "bcByy3kGe34w": {
           "name": "Etéreo",
@@ -31138,7 +31138,7 @@
         },
         "fdufdlkSe5d4": {
           "name": "Espírito Empíreo Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Espírito Empíreo, inimigos que a atacam sempre sofrem -1 nas rolagens para acertar por Espírito Empíreo (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "O2Cd7OibBBA5": {
           "name": "Sem Retirada",
@@ -31318,7 +31318,7 @@
         },
         "4NMqPbqMvE4C": {
           "name": "Manter a Linha Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Manter a Linha, eles sempre recebem +1 nas rolagens de Teste de Moral dessa regra (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "eU6uz90H82Sw": {
           "name": "Alcance Estendido de Bônus",
@@ -31342,15 +31342,15 @@
         },
         "LbpquFUyGSZ7": {
           "name": "Valoroso",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, a unidade recebe +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "Sdcb8VAeTxji": {
           "name": "Manter a Linha",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham se movido durante sua ativação neste round."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, eles recebem +1 nas rolagens de Teste de Moral desde que não tenham ativado e se movido durante sua ativação neste round."
         },
         "TbjUdR-OJZPw": {
           "name": "Valoroso Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham se movido durante sua ativação."
+          "description": "Se a maioria dos modelos nesta unidade tiver Valoroso, a unidade sempre recebe o +1 nas rolagens de Teste de Moral dessa regra, em vez de apenas desde que não tenham ativado e se movido durante sua ativação."
         },
         "XTLizAKBVOIZ": {
           "name": "Bônus de Defesa",
@@ -31366,7 +31366,7 @@
         },
         "Anx9Iim2k-Ws": {
           "name": "Proteção Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Proteção, eles sempre ignoram ferimentos de tiros/cargas em rolagens de 6+ de Proteção (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "E8tvOAPUp2lA": {
           "name": "Bônus de Bênção Angelical Aprimorada",
@@ -31374,7 +31374,7 @@
         },
         "KbbLvs-sSSPi": {
           "name": "Bênção Angelical Aprimorada",
-          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Bênção Angelical, eles sempre ignoram ferimentos de tiro/carga em rolagens de 6+ por Bênção Angelical (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "KTetx0KIX3i-": {
           "name": "Marca de Matador",
@@ -31386,7 +31386,7 @@
         },
         "mCYGI3sU3jKI": {
           "name": "Bênção Angelical",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não se moveram durante sua ativação neste round, ele é ignorado em 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofrer ferimentos, role um dado para cada um. Se o ferimento foi de uma magia, ele é ignorado em 2+. Se o ferimento não foi de uma magia, e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado em 6+."
         },
         "N0JRcI01vSBT": {
           "name": "Morte",
@@ -31398,7 +31398,7 @@
         },
         "zu6H7MyN3f8U": {
           "name": "Proteção",
-          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não se moveram durante sua ativação neste round, ele é ignorado com 6+."
+          "description": "Quando uma unidade onde a maioria dos modelos tem esta regra sofre ferimentos, role um dado para cada um. Se o ferimento veio de uma magia, ele é ignorado com 2+. Se não veio de uma magia e os modelos não ativaram e se moveram durante sua ativação neste round, ele é ignorado com 6+."
         },
         "6uuhxngLr8N7": {
           "name": "Aura de Legião Real Aprimorada",
@@ -31586,7 +31586,7 @@
         },
         "df-9jrAw7ytM": {
           "name": "Sombrio",
-          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
+          "description": "Se a maioria dos modelos nesta unidade tiver esta regra, desde que não tenham ativado e se movido durante sua ativação neste round, quando forem alvo de tiros ou carga por uma unidade inimiga, essa unidade inimiga sofre -4\"/-2\" de alcance até um mínimo de 6\"."
         },
         "jdxaM66DHbMQ": {
           "name": "Destrutivo",
@@ -31594,7 +31594,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "h_TEDAiM7Cy-": {
           "name": "Bucaneiro",
@@ -37019,7 +37019,7 @@
         "armyId": "aWr-VySOga3Icowr",
         "gameSystem": 11,
         "book": "Machine Cults",
-        "collectedAt": "2026-11-26",
+        "collectedAt": "2026-11-28",
         "system": "gfwf"
       },
       "rules": {
