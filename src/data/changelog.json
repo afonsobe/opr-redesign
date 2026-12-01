@@ -3,6 +3,16 @@
     "date": "December 1, 2026",
     "datePtBR": "1 de dezembro de 2026",
     "items": [
+      "**Refresh all saved lists:** My Lists gains a **Refresh all** button that updates every saved list in sequence, with progress feedback and a single summary alert if any list fails. Per-list buttons and all list details are unchanged."
+    ],
+    "itemsPtBR": [
+      "**Atualizar todas as listas salvas:** Minhas listas ganha o botão **Atualizar todas**, que atualiza todas as listas salvas em sequência, com progresso e um único aviso resumo se alguma lista falhar. Os botões individuais e todas as informações das listas permanecem iguais."
+    ]
+  },
+  {
+    "date": "December 1, 2026",
+    "datePtBR": "1 de dezembro de 2026",
+    "items": [
       "**My Lists cards:** saved lists now appear in responsive columns with the Army Forge cover used in the card summary, plus the army name just above the points. All previous details and actions are kept (name, points/limit, updated time, Load/Refresh/Delete).",
       "**New Army Forge terms translated:** 5 weapons from the latest `gf` update — Dual Heavy Missile-Swarm Launchers, Dual Heavy Rocket-Swarm Launchers, Dual Super-Heavy Flamers, Dual Heavy Strike Cannons and Dual Heavy Blast Cannons."
     ],

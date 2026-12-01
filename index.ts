@@ -613,6 +613,18 @@ inputElement.addEventListener('keydown', (event) => {
   }
 });
 
+async function refreshSavedList(saved: SavedList): Promise<boolean> {
+  try {
+    const army = await fetchArmy(saved.id);
+    await pruneRemovedUnitImages(army);
+    await saveList(army, saved.input);
+    return true;
+  } catch (error) {
+    console.error('Failed to refresh list:', error);
+    return false;
+  }
+}
+
 const listsCallbacks: ListsViewCallbacks = {
   onLoad: (saved: SavedList) => {
     inputElement.value = saved.input;
@@ -622,15 +634,23 @@ const listsCallbacks: ListsViewCallbacks = {
     window.location.hash = '#/';
   },
   onRefresh: async (saved: SavedList) => {
-    try {
-      const army = await fetchArmy(saved.id);
-      await pruneRemovedUnitImages(army);
-      await saveList(army, saved.input);
-    } catch (error) {
-      console.error('Failed to refresh list:', error);
-      window.alert(t('msg.refreshError'));
+    const updated = await refreshSavedList(saved);
+    if (!updated) window.alert(t('msg.refreshError'));
+    await refreshListsView();
+  },
+  onRefreshAll: async (lists, onProgress) => {
+    let updated = 0;
+    let done = 0;
+    // Sequencial para não inundar a API do Army Forge com várias listas de uma vez.
+    for (const saved of lists) {
+      if (await refreshSavedList(saved)) updated++;
+      done++;
+      onProgress?.(done, lists.length);
     }
     await refreshListsView();
+    if (updated < lists.length) {
+      window.alert(t('lists.refreshAllPartial', { done: updated, total: lists.length }));
+    }
   },
   onDelete: async (saved: SavedList) => {
     await deleteList(saved.id);

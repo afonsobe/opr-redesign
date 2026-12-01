@@ -5,6 +5,10 @@ import { getLang, t } from '../i18n';
 export interface ListsViewCallbacks {
   onLoad: (saved: SavedList) => void;
   onRefresh: (saved: SavedList) => Promise<void>;
+  onRefreshAll: (
+    lists: SavedList[],
+    onProgress?: (done: number, total: number) => void,
+  ) => Promise<void>;
   onDelete: (saved: SavedList) => Promise<void>;
 }
 
@@ -91,7 +95,11 @@ function createCoverImage(saved: SavedList): HTMLImageElement | undefined {
   return image;
 }
 
-function createListItem(saved: SavedList, cb: ListsViewCallbacks): HTMLDivElement {
+function createListItem(
+  saved: SavedList,
+  cb: ListsViewCallbacks,
+  refreshButtons: Set<HTMLButtonElement>,
+): HTMLDivElement {
   const item = document.createElement('div');
   item.className = 'saved-list';
 
@@ -135,6 +143,7 @@ function createListItem(saved: SavedList, cb: ListsViewCallbacks): HTMLDivElemen
 
   const refreshButton = createButton(t('lists.refresh'), 'saved-list-btn');
   refreshButton.title = t('lists.refreshTitle');
+  refreshButtons.add(refreshButton);
   refreshButton.addEventListener('click', () => {
     refreshButton.disabled = true;
     refreshButton.textContent = t('lists.refreshing');
@@ -179,6 +188,44 @@ export function renderListsView(
     return;
   }
 
+  const refreshButtons = new Set<HTMLButtonElement>();
+
+  const toolbar = document.createElement('div');
+  toolbar.className = 'saved-list-toolbar';
+  const refreshAllButton = createButton(
+    t('lists.refreshAll'),
+    'saved-list-btn saved-list-btn--all',
+  );
+  refreshAllButton.title = t('lists.refreshAllTitle');
+  const refreshAllStatus = document.createElement('span');
+  refreshAllStatus.className = 'saved-list-refresh-status';
+  refreshAllStatus.setAttribute('role', 'status');
+  refreshAllStatus.setAttribute('aria-live', 'polite');
+
+  refreshAllButton.addEventListener('click', () => {
+    refreshAllButton.disabled = true;
+    refreshAllButton.textContent = t('lists.refreshingAll');
+    for (const button of refreshButtons) button.disabled = true;
+
+    void cb
+      .onRefreshAll(lists, (done, total) => {
+        refreshAllStatus.textContent = t('lists.refreshAllProgress', { done, total });
+      })
+      .catch((error) => {
+        console.error('Failed to refresh all lists:', error);
+        window.alert(t('msg.refreshError'));
+      })
+      .finally(() => {
+        refreshAllButton.disabled = false;
+        refreshAllButton.textContent = t('lists.refreshAll');
+        refreshAllStatus.textContent = '';
+        for (const button of refreshButtons) button.disabled = false;
+      });
+  });
+
+  toolbar.append(refreshAllButton, refreshAllStatus);
+  container.append(toolbar);
+
   const groups = new Map<string, SavedList[]>();
   for (const saved of lists) {
     const system = fullSystemName(saved.payload.gameSystemSlug || saved.gameSystem);
@@ -204,7 +251,9 @@ export function renderListsView(
     const sortedLists = [...systemLists].sort((a, b) =>
       collator.compare(listDisplayName(a), listDisplayName(b)),
     );
-    for (const saved of sortedLists) groupList.append(createListItem(saved, cb));
+    for (const saved of sortedLists) {
+      groupList.append(createListItem(saved, cb, refreshButtons));
+    }
 
     section.append(heading, groupList);
     listEl.append(section);

@@ -80,6 +80,11 @@ const en = {
   'lists.refreshing': 'Refreshing...',
   'lists.refreshTitle':
     'Update this list with its latest version saved on Army Forge. Only runs when you click it.',
+  'lists.refreshAll': 'Refresh all',
+  'lists.refreshAllTitle': 'Refresh every saved list with its latest version from Army Forge.',
+  'lists.refreshingAll': 'Refreshing all...',
+  'lists.refreshAllProgress': 'Refreshed {done} of {total}...',
+  'lists.refreshAllPartial': 'Updated {done} of {total} lists. Some lists could not be refreshed.',
   'lists.delete': 'Delete',
   'lists.deleteTitle': 'Remove this list from your saved lists.',
   'lists.confirmDelete': 'Remove "{name}" from your saved lists?',
@@ -332,6 +337,12 @@ const ptBR: Record<Key, string> = {
   'lists.refreshing': 'Atualizando...',
   'lists.refreshTitle':
     'Atualiza esta lista com a versão mais recente do Army Forge. Só acontece quando você clica.',
+  'lists.refreshAll': 'Atualizar todas',
+  'lists.refreshAllTitle': 'Atualiza todas as listas salvas com a versão mais recente do Army Forge.',
+  'lists.refreshingAll': 'Atualizando todas...',
+  'lists.refreshAllProgress': 'Atualizadas {done} de {total}...',
+  'lists.refreshAllPartial':
+    'Atualizadas {done} de {total} listas. Algumas listas não puderam ser atualizadas.',
   'lists.delete': 'Excluir',
   'lists.deleteTitle': 'Remover esta lista das suas listas salvas.',
   'lists.confirmDelete': 'Remover "{name}" das suas listas salvas?',
