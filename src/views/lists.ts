@@ -1,3 +1,4 @@
+import { armyBookName, armyCoverImage } from '../army-image';
 import type { SavedList } from '../db';
 import { getLang, t } from '../i18n';
 
@@ -74,9 +75,28 @@ function listDisplayName(saved: SavedList): string {
   return saved.name || t('lists.unnamed');
 }
 
+// Mesma capa usada no resumo das cartas (livro com mais unidades/naves).
+function createCoverImage(saved: SavedList): HTMLImageElement | undefined {
+  const cover = armyCoverImage(saved.payload);
+  if (!cover) return undefined;
+
+  const image = document.createElement('img');
+  image.className = 'saved-list-image';
+  image.src = cover.url;
+  image.alt = cover.alt;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  image.addEventListener('error', () => image.remove(), { once: true });
+  return image;
+}
+
 function createListItem(saved: SavedList, cb: ListsViewCallbacks): HTMLDivElement {
   const item = document.createElement('div');
   item.className = 'saved-list';
+
+  const cover = createCoverImage(saved);
+  if (cover) item.append(cover);
 
   const info = document.createElement('div');
   info.className = 'saved-list-info';
@@ -84,6 +104,15 @@ function createListItem(saved: SavedList, cb: ListsViewCallbacks): HTMLDivElemen
   const name = document.createElement('div');
   name.className = 'saved-list-name';
   name.textContent = listDisplayName(saved);
+
+  // Nome do exército/livro da mesma capa, antes dos pontos.
+  const armyName = armyBookName(saved.payload);
+  const army = armyName
+    ? Object.assign(document.createElement('div'), {
+        className: 'saved-list-army',
+        textContent: armyName,
+      })
+    : undefined;
 
   const meta = document.createElement('div');
   meta.className = 'saved-list-meta';
@@ -93,7 +122,9 @@ function createListItem(saved: SavedList, cb: ListsViewCallbacks): HTMLDivElemen
   when.className = 'saved-list-when';
   when.textContent = t('lists.updated', { when: timeAgo(saved.updatedAt) });
 
-  info.append(name, meta, when);
+  info.append(name);
+  if (army) info.append(army);
+  info.append(meta, when);
 
   const actions = document.createElement('div');
   actions.className = 'saved-list-actions';

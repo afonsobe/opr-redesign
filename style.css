@@ -459,17 +459,17 @@ body.nav-open .nav-overlay {
 /* ---------- Minhas listas ---------- */
 
 .saved-lists {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+  align-items: stretch;
 }
 
 .saved-list-groups {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  max-width: 720px;
+  max-width: 1180px;
 }
 
 .saved-list-system {
@@ -480,19 +480,44 @@ body.nav-open .nav-overlay {
 
 .saved-list {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 14px 18px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  min-width: 0;
+  padding: 14px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: var(--shadow);
 }
 
+.saved-list-image {
+  display: block;
+  width: 100%;
+  height: 96px;
+  padding: 6px;
+  box-sizing: border-box;
+  object-fit: contain;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.saved-list-info {
+  min-width: 0;
+}
+
 .saved-list-name {
   font-size: 15px;
   font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.saved-list-army {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 4px;
   overflow-wrap: anywhere;
 }
 
@@ -511,8 +536,9 @@ body.nav-open .nav-overlay {
 
 .saved-list-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  flex-shrink: 0;
+  margin-top: auto;
 }
 
 .saved-list-btn {
@@ -1756,9 +1782,8 @@ body:not(.card-layout-tcg) .card-wrapper > .card {
     border-radius: 14px;
   }
 
-  .saved-list {
-    flex-direction: column;
-    align-items: stretch;
+  .saved-lists {
+    grid-template-columns: 1fr;
   }
 
   .saved-list-actions {

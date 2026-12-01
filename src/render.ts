@@ -1,4 +1,5 @@
 import html2canvas from 'html2canvas';
+import { armyCoverImage } from './army-image';
 import { getLang, t, tn } from './i18n';
 // Tradução do conteúdo vindo do Army Forge (regras, armas e magias). Aplica-se
 // só na hora de desenhar: os dados em `army` continuam em inglês para as
@@ -3218,22 +3219,12 @@ export function renderArmySummary(section: HTMLElement, army: ArmyList): void {
   );
   section.replaceChildren(details);
 
-  const bookCounts = new Map<string, number>();
-  for (const unit of Array.isArray(army.units) ? army.units : []) {
-    if (unit.armyId) bookCounts.set(unit.armyId, (bookCounts.get(unit.armyId) ?? 0) + 1);
-  }
-  for (const ship of getShips(army)) {
-    const fleetId = ship.fleetId === 'common' ? 'Xp0jnYANoRO2pFrw' : ship.fleetId;
-    if (fleetId) bookCounts.set(fleetId, (bookCounts.get(fleetId) ?? 0) + 1);
-  }
-  const imageBook = (army.armyBooks ?? [])
-    .filter((book) => book.imageUrl)
-    .sort((a, b) => (bookCounts.get(b.id) ?? 0) - (bookCounts.get(a.id) ?? 0))[0];
-  if (imageBook?.imageUrl) {
+  const cover = armyCoverImage(army);
+  if (cover) {
     const image = document.createElement('img');
     image.className = 'army-summary-image';
-    image.src = imageBook.imageUrl;
-    image.alt = imageBook.name;
+    image.src = cover.url;
+    image.alt = cover.alt;
     image.loading = 'lazy';
     image.decoding = 'async';
     image.referrerPolicy = 'no-referrer';

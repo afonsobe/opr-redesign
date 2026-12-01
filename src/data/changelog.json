@@ -1,5 +1,17 @@
 [
   {
+    "date": "December 1, 2026",
+    "datePtBR": "1 de dezembro de 2026",
+    "items": [
+      "**My Lists cards:** saved lists now appear in responsive columns with the Army Forge cover used in the card summary, plus the army name just above the points. All previous details and actions are kept (name, points/limit, updated time, Load/Refresh/Delete).",
+      "**New Army Forge terms translated:** 5 weapons from the latest `gf` update — Dual Heavy Missile-Swarm Launchers, Dual Heavy Rocket-Swarm Launchers, Dual Super-Heavy Flamers, Dual Heavy Strike Cannons and Dual Heavy Blast Cannons."
+    ],
+    "itemsPtBR": [
+      "**Cards em “Minhas listas”:** as listas salvas agora aparecem em colunas responsivas com a capa do Army Forge usada no resumo das cartas, além do nome do army logo antes dos pontos. Todas as informações e ações anteriores foram mantidas (nome, pontos/limite, atualização e Carregar/Atualizar/Excluir).",
+      "**Novos termos do Army Forge traduzidos:** 5 armas da atualização mais recente de `gf` — Lançadores de Enxame de Mísseis Pesados Duplos, Lançadores de Enxame de Foguetes Pesados Duplos, Lança-Chamas Superpesados Duplos, Canhões de Ataque Pesados Duplos e Canhões Explosivos Pesados Duplos."
+    ]
+  },
+  {
     "date": "November 28, 2026",
     "datePtBR": "28 de novembro de 2026",
     "items": [
