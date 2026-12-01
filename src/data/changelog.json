@@ -3,6 +3,20 @@
     "date": "December 1, 2026",
     "datePtBR": "1 de dezembro de 2026",
     "items": [
+      "**Spirit Vines fixed:** the spell text no longer shows the broken `que sofrer... que sofre` fragment; it now reads `que sofre 4 acertos com AP(1) e Crush` (translated) in every system that has it.",
+      "**Translation quality check:** a new offline check compares each translation with the English text (numbers, distances, dice, rule names from the glossary, cut-off sentences, leftover English). Running it over the whole dictionary found and fixed more errors: a doubled `sempre sempre` in 9 rules, `Lacerate`, `Fragment`, `Unstoppable`, `Melee Slayer`, `Rending`, `Enhanced Scurry`, `Piercing Marksman` and `Rapid Rush` written inconsistently in 25 spells, plus `Watchborn` and `Ratpack` in 2 rules. From now on the update check only runs it on terms that changed.",
+      "**My Lists:** the army name from Army Forge now starts with the system abbreviation, e.g. `GF - Battle Brothers`."
+    ],
+    "itemsPtBR": [
+      "**Vinhas Espirituais corrigida:** o texto da magia não mostra mais o trecho quebrado `que sofrer... que sofre`; agora diz `que sofre 4 acertos com PA(1) e Esmagar` em todos os sistemas que a têm.",
+      "**Verificação de qualidade das traduções:** uma nova checagem offline compara cada tradução com o inglês (números, distâncias, dados, nomes de regras do glossário, frases cortadas e inglês que sobrou). Rodando no dicionário inteiro, ela encontrou e corrigiu mais erros: `sempre sempre` repetido em 9 regras, termos como `Lacerar`, `Fragmentação`, `Imparável`, `Matador Corpo a Corpo`, `Dilacerante`, `Correria Aprimorado`, `Atirador Perfurante` e `Corrida Rápida` escritos de forma inconsistente em 25 magias, além de `Nascido da Vigília` e `Alcatéia` em 2 regras. Daqui em diante, a verificação de updates roda essa checagem apenas nos termos que mudaram.",
+      "**Minhas listas:** o nome do army vindo do Army Forge agora começa com a sigla do sistema, por exemplo `GF - Battle Brothers`."
+    ]
+  },
+  {
+    "date": "December 1, 2026",
+    "datePtBR": "1 de dezembro de 2026",
+    "items": [
       "**Refresh all saved lists:** My Lists gains a **Refresh all** button that updates every saved list in sequence, with progress feedback and a single summary alert if any list fails. Per-list buttons and all list details are unchanged."
     ],
     "itemsPtBR": [

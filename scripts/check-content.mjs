@@ -12,10 +12,17 @@
 //   - "removido": termo que estava na fonte e sumiu da API.
 // Também lista traduções vazias e entradas sem referência na fonte.
 //
+// Para os termos que mudaram ou apareceram na API, roda a análise de qualidade
+// (scripts/quality-content.mjs) comparando o inglês novo com a tradução atual:
+// números/distâncias/dados, termos de regra do glossário, fragmentos cortados,
+// inglês residual e delimitadores. O dicionário inteiro NÃO é reprocessado;
+// só entram na análise as entradas de result.changed/result.added.
+//
 // Sai com código 1 quando encontra algo para revisar.
 
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { analyzeEntry, buildGlossary } from './quality-content.mjs';
 
 const API = 'https://army-forge.onepagerules.com/api';
 const GAME_SYSTEM_IDS = { gf: 2, gff: 3, aof: 4, aofs: 5, aofr: 6, gfwf: 11 };
@@ -219,6 +226,38 @@ function list(label, entries, describe) {
   for (const entry of entries) console.log(`    - ${describe(entry)}`);
 }
 
+// Analisa só as entradas que mudaram/entraram na API, usando o inglês novo e a
+// tradução que já existe no dicionário. Entradas sem tradução ficam de fora:
+// elas já aparecem no contador de "sem tradução".
+function qualityOf(section, sourceMap, currentMap, translations, changes, glossary) {
+  const results = [];
+  const check = (key, source, name) => {
+    const translated = translations?.[key];
+    if (!translated) return;
+    const issues = analyzeEntry({ section, source, translated, name, glossary }).filter(
+      (issue) => issue.level !== 'info',
+    );
+    if (issues.length > 0) results.push({ key, name, issues });
+  };
+  for (const entry of changes.changed) {
+    check(entry.key, { ...sourceMap[entry.key], ...entry.to }, entry.name);
+  }
+  for (const entry of changes.added) {
+    check(entry.key, currentMap.get(entry.key), entry.name);
+  }
+  return results;
+}
+
+function printQuality(label, entries) {
+  if (entries.length === 0) return;
+  console.log(`  ${label} — qualidade das traduções afetadas: ${entries.length}`);
+  for (const entry of entries) {
+    for (const issue of entry.issues) {
+      console.log(`    - ${entry.name} (${entry.key}) [${issue.level}] ${issue.message}`);
+    }
+  }
+}
+
 function translationState(ptSection, sourceSection, fields) {
   let empty = 0;
   let orphan = 0;
@@ -236,6 +275,9 @@ function translationState(ptSection, sourceSection, fields) {
 async function main() {
   const sourceFile = JSON.parse(await readFile(resolve(args.source), 'utf8'));
   const outFile = JSON.parse(await readFile(resolve(args.out), 'utf8'));
+  // O glossário (nome EN -> nome pt-BR de cada regra) é montado uma vez;
+  // depois a análise de qualidade roda apenas nas entradas alteradas.
+  const glossary = buildGlossary(sourceFile, outFile);
   const aliases = await loadAliases();
   const systems = sourceFile.systems || {};
   const slugs = Object.keys(systems).filter(
@@ -274,13 +316,20 @@ async function main() {
 
     for (const [label, sourceMap, currentMap, fields, ptFields] of sections) {
       const result = compare(sourceMap, currentMap, fields);
-      const state = translationState(pt[mapKey(label)], sourceMap, ptFields);
+      const sectionKey = mapKey(label);
+      const state = translationState(pt[sectionKey], sourceMap, ptFields);
       list(`${label} com texto novo na API`, result.changed, describeChange);
       list(`${label} novas na API`, result.added, (entry) => `${entry.name} (${entry.key})`);
       list(`${label} removidas da API`, result.missing, (entry) => `${entry.name} (${entry.key})`);
       if (state.empty > 0) console.log(`  ${label} sem tradução: ${state.empty}`);
       if (state.orphan > 0) console.log(`  ${label} traduzidas sem fonte: ${state.orphan}`);
+      const quality = qualityOf(sectionKey, sourceMap, currentMap, pt[sectionKey], result, glossary);
+      printQuality(label, quality);
       issues += result.changed.length + result.added.length + result.missing.length;
+      issues += quality.reduce(
+        (total, entry) => total + entry.issues.filter((issue) => issue.level === 'error').length,
+        0,
+      );
     }
   }
 

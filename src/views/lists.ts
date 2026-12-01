@@ -75,6 +75,20 @@ function fullSystemName(system: string): string {
   return names[key] ?? (system.trim() || t('lists.unknown'));
 }
 
+// Sigla oficial do sistema, mostrada antes do nome do exército (ex.: "GF").
+function systemAbbreviation(system: string): string {
+  const full = fullSystemName(system);
+  const abbreviations: Record<string, string> = {
+    'Grimdark Future': 'GF',
+    'Grimdark Future: Firefight': 'GFF',
+    'Grimdark Future: Warfleets': 'GFWF',
+    'Age of Fantasy': 'AoF',
+    'Age of Fantasy: Skirmish': 'AoFS',
+    'Age of Fantasy: Regiments': 'AoFR',
+  };
+  return abbreviations[full] ?? '';
+}
+
 function listDisplayName(saved: SavedList): string {
   return saved.name || t('lists.unnamed');
 }
@@ -114,7 +128,9 @@ function createListItem(
   name.textContent = listDisplayName(saved);
 
   // Nome do exército/livro da mesma capa, antes dos pontos.
-  const armyName = armyBookName(saved.payload);
+  const bookName = armyBookName(saved.payload);
+  const abbreviation = systemAbbreviation(saved.payload.gameSystemSlug || saved.gameSystem);
+  const armyName = bookName && abbreviation ? `${abbreviation} - ${bookName}` : bookName;
   const army = armyName
     ? Object.assign(document.createElement('div'), {
         className: 'saved-list-army',

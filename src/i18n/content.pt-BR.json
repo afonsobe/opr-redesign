@@ -1547,7 +1547,7 @@
         },
         "DkFg1ochRDYR": {
           "name": "Operativo Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Operativo Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Operativo Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Operativo Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Operativo Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "DXab0T1mtWak": {
           "name": "Aura de Operativo Sombrio Aprimorado",
@@ -1627,7 +1627,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "asZsQqR_73or": {
           "name": "Combatente Versátil Aprimorado",
@@ -1643,7 +1643,7 @@
         },
         "rIgfEKIxk1CA": {
           "name": "Nascido da Vigília Aprimorado",
-          "description": "Se este modelo tiver Vigia, ele sempre recebe PA(+1) ou +1 nas rolagens para acertar de Vigia (em vez de apenas ao atirar ou carregar o alvo válido mais próximo)."
+          "description": "Se este modelo tiver Nascido da Vigília, ele sempre recebe PA(+1) ou +1 nas rolagens para acertar de Nascido da Vigília (em vez de apenas ao atirar ou carregar o alvo válido mais próximo)."
         },
         "MmLijhHpEF37": {
           "name": "Nascido do Lobo Aprimorado",
@@ -7859,7 +7859,7 @@
         },
         "a1ewN99UxVcB": {
           "name": "Bônus de Contra-Ataque em Combate Corpo a Corpo",
-          "description": "Uma vez por ativação, antes de atacar, escolha uma unidade aliada a até 12\". Ela recebe Contra-Ataque em Combate uma vez (na próxima vez que o efeito se aplicar)."
+          "description": "Uma vez por ativação, antes de atacar, escolha uma unidade aliada a até 12\". Ela recebe Contra-Ataque em Combate Corpo a Corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "a6Ze2uaBlNHX": {
           "name": "Controle Mental",
@@ -8763,7 +8763,7 @@
         },
         "rIgfEKIxk1CA": {
           "name": "Nascido da Vigília Aprimorado",
-          "description": "Se este modelo tiver Vigia, ele sempre recebe PA(+1) ou +1 nas rolagens para acertar de Vigia (em vez de apenas ao atirar ou carregar o alvo válido mais próximo)."
+          "description": "Se este modelo tiver Nascido da Vigília, ele sempre recebe PA(+1) ou +1 nas rolagens para acertar de Nascido da Vigília (em vez de apenas ao atirar ou carregar o alvo válido mais próximo)."
         },
         "rJSSHbaRMID4": {
           "name": "Baliza de Emboscada",
@@ -8883,7 +8883,7 @@
         },
         "trV7P42DyQGH": {
           "name": "Bônus de Estocada em Combate Corpo a Corpo",
-          "description": "Uma vez por ativação, antes de atacar, escolha uma unidade aliada a até 12\". Ela recebe Estocada em Combate uma vez (na próxima vez que o efeito se aplicar)."
+          "description": "Uma vez por ativação, antes de atacar, escolha uma unidade aliada a até 12\". Ela recebe Estocada em Combate Corpo a Corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "TTL5RNmwotoh": {
           "name": "Matador Corpo a Corpo",
@@ -9147,7 +9147,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ZHykLbU6nUWl": {
           "name": "Procriação",
@@ -18136,7 +18136,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -18532,7 +18532,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "ZHykLbU6nUWl": {
           "name": "Procriação",
@@ -22491,7 +22491,7 @@
         },
         "Blade Storm::Pick one enemy unit within 24\" in line of sight, which takes 6 hits with Lacerate.": {
           "name": "Tempestade de Lâminas",
-          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão, que sofre 6 acertos com Lacrar."
+          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão, que sofre 6 acertos com Lacerar."
         },
         "Blazing Starlight::Pick one enemy model within 18\" in line of sight, which takes 2 hits with Demolish. This effect is resolved as if the target was a unit of [1].": {
           "name": "Brilho Flamejante",
@@ -22587,7 +22587,7 @@
         },
         "Cursed Strike::Pick one enemy unit within 6\", which takes 3 hits with Fragment.": {
           "name": "Golpe Amaldiçoado",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmentação."
         },
         "Dance of Death::Pick up to two friendly units within 12\", which get Teleport once (next time the effect would apply).": {
           "name": "Dança da Morte",
@@ -22631,7 +22631,7 @@
         },
         "Drain Spirit::Pick up to three friendly units within 18\", which get Unstoppable on its weapons in melee once (next time the effect would apply).": {
           "name": "Dreno de Espírito",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Unstoppable em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Imparável em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Dread Shriek::Pick one enemy unit within 12\" in line of sight, which takes 4 hits with Surge. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
           "name": "Uivo da Perdição",
@@ -22711,7 +22711,7 @@
         },
         "God-Mother's Frenzy::Pick one friendly unit within 12\", which gets Melee Slayer once (next time the effect would apply).": {
           "name": "Frenesi da Mãe",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador Corpo a Corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Godly Smash::Pick one enemy unit within 12\" in line of sight, which takes 4 hits with AP(1) and Pierce.": {
           "name": "Esmagar Divino",
@@ -22727,7 +22727,7 @@
         },
         "Great Trampling::Pick one enemy unit within 12\" in line of sight, which takes 4 hits with Fragment.": {
           "name": "Grande Pisotada",
-          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 4 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 4 acertos com Fragmentação."
         },
         "Havoc Boost::Pick up to three friendly units within 18\", which get Enhanced Havocbound once (next time the effect would apply).": {
           "name": "Impulso do Caos",
@@ -22835,11 +22835,11 @@
         },
         "Magic Fists::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Rending on their weapons in melee against once (next time the effect would apply).": {
           "name": "Punhos Mágicos",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Dilacerar em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Dilacerante em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Magic Skitter-Step::Pick up to three friendly units within 18\", which get Enhanced Scurry once (next time the effect would apply).": {
           "name": "Passo de Corrida",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria Aprimorado uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Magic Targeting::Pick up to two enemy units within 18\" in line of sight, which friendly units get +1 to hit rolls in melee against once (next time the effect would apply).": {
           "name": "Direcionamento Mágico",
@@ -22975,7 +22975,7 @@
         },
         "Rune of Piercing::Pick up to two friendly units within 12\", which get Piercing Marksman once (next time the effect would apply).": {
           "name": "Runa da Perfuração",
-          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Tiro Perfurante uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Atirador Perfurante uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Rune of Protection::Pick up to two friendly units within 12\", which get Enhanced Sturdy once (next time the effect would apply).": {
           "name": "Runa da Proteção",
@@ -23023,7 +23023,7 @@
         },
         "Shock Attack::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Unstoppable on their weapons when shooting against once (next time the effect would apply).": {
           "name": "Ataque de Choque",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Unstoppable em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Imparável em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Shock Energy::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Slayer against once (next time the effect would apply).": {
           "name": "Energia de Choque",
@@ -23063,11 +23063,11 @@
         },
         "Spirit Vines::Pick one enemy unit within 18\" in line of sight, which takes 4 hits with AP(1) and Smash.": {
           "name": "Vinhas Espirituais",
-          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofrer... que sofre 4 acertos com PA(1) e Esmagar."
+          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 4 acertos com PA(1) e Esmagar."
         },
         "Spirit Wind::Pick one friendly unit within 12\", which gets Rapid Rush once (next time the effect would apply).": {
           "name": "Vento Espiritual",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Rápido uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Corrida Rápida uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Star Blessing::Pick up to three friendly units within 18\", which get Enhanced Angelic Blessing once (next time the effect would apply).": {
           "name": "Bênção Estelar",
@@ -24179,7 +24179,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -25283,7 +25283,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "h_TEDAiM7Cy-": {
           "name": "Bucaneiro",
@@ -28268,7 +28268,7 @@
         },
         "Spirit Vines::Pick one enemy unit within 18\" in line of sight, which takes 4 hits with AP(1) and Smash.": {
           "name": "Vinhas Espirituais",
-          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofrer... que sofre 4 acertos com PA(1) e Esmagar."
+          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 4 acertos com PA(1) e Esmagar."
         },
         "Tree Stomp::Pick one enemy model within 18\" in line of sight, which takes 1 hit with AP(4). This effect is resolved as if the target was a unit of [1].": {
           "name": "Pisotada de Árvore",
@@ -28428,7 +28428,7 @@
         },
         "Blade Storm::Pick one enemy unit within 24\" in line of sight, which takes 6 hits with Lacerate.": {
           "name": "Tempestade de Lâminas",
-          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão, que sofre 6 acertos com Lacrar."
+          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão, que sofre 6 acertos com Lacerar."
         },
         "Dark Isle Spirit::Pick one friendly unit within 12\", which gets Enhanced Harassing once (next time the effect would apply).": {
           "name": "Espírito da Ilha Escura",
@@ -28492,7 +28492,7 @@
         },
         "Spirit Wind::Pick one friendly unit within 12\", which gets Rapid Rush once (next time the effect would apply).": {
           "name": "Vento Espiritual",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Rápido uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Corrida Rápida uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Choking Fog::Pick up to two enemy units within 9\", which take 4 hits each.": {
           "name": "Névoa Entorpecedora",
@@ -28552,7 +28552,7 @@
         },
         "Shock Attack::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Unstoppable on their weapons when shooting against once (next time the effect would apply).": {
           "name": "Ataque de Choque",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Unstoppable em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Imparável em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Star Strike::Pick up to three friendly units within 18\", which get Unpredictable Fighter once (next time the effect would apply).": {
           "name": "Golpe Estelar",
@@ -28660,7 +28660,7 @@
         },
         "Rune of Piercing::Pick up to two friendly units within 12\", which get Piercing Marksman once (next time the effect would apply).": {
           "name": "Runa da Perfuração",
-          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Tiro Perfurante uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Atirador Perfurante uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Barbed Chains::Pick one enemy unit within 24\" in line of sight, which takes 6 hits.": {
           "name": "Correntes Farpeadas",
@@ -28800,7 +28800,7 @@
         },
         "Great Trampling::Pick one enemy unit within 12\" in line of sight, which takes 4 hits with Fragment.": {
           "name": "Grande Pisotada",
-          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 4 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 4 acertos com Fragmentação."
         },
         "Ice Maw::Pick one enemy unit within 18\" in line of sight, which takes 6 hits with AP(2).": {
           "name": "Foice de Gelo",
@@ -28824,7 +28824,7 @@
         },
         "Magic Fists::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Rending on their weapons in melee against once (next time the effect would apply).": {
           "name": "Punhos Mágicos",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Dilacerar em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Dilacerante em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Way-Clan Chant::Pick up to three friendly units within 18\", which get Enhanced Ferocious once (next time the effect would apply).": {
           "name": "Canto do Clã",
@@ -28840,7 +28840,7 @@
         },
         "Drain Spirit::Pick up to three friendly units within 18\", which get Unstoppable on its weapons in melee once (next time the effect would apply).": {
           "name": "Dreno de Espírito",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Unstoppable em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Imparável em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Rapid Ossification::Pick one friendly unit within 12\", which gets Enhanced Ossified once (next time the effect would apply).": {
           "name": "Ossificação Rápida",
@@ -28868,7 +28868,7 @@
         },
         "God-Mother's Frenzy::Pick one friendly unit within 12\", which gets Melee Slayer once (next time the effect would apply).": {
           "name": "Frenesi da Mãe",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador Corpo a Corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Heavenly Strike::Pick up to two enemy units within 6\", which take 4 hits with AP(2) each.": {
           "name": "Descarga Celestial",
@@ -28880,7 +28880,7 @@
         },
         "Magic Skitter-Step::Pick up to three friendly units within 18\", which get Enhanced Scurry once (next time the effect would apply).": {
           "name": "Passo de Corrida",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria Aprimorado uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Fateful Guidance::Pick one friendly unit within 12\", which gets Steadfast once (next time the effect would apply).": {
           "name": "Orientação Fática",
@@ -28956,7 +28956,7 @@
         },
         "Cursed Strike::Pick one enemy unit within 6\", which takes 3 hits with Fragment.": {
           "name": "Golpe Amaldiçoado",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmentação."
         },
         "Dance of Death::Pick up to two friendly units within 12\", which get Teleport once (next time the effect would apply).": {
           "name": "Dança da Morte",
@@ -30369,7 +30369,7 @@
         },
         "qQNXJkFzIjyq": {
           "name": "Véu Selvagem Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Véu Selvagem, unidades inimigas que a atirarem ou carregarem sempre sofrem -4\"/-2\" no alcance ao mirar neles por Véu Selvagem (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "qrG_DXJez5Dg": {
           "name": "Músico",
@@ -31609,7 +31609,7 @@
         },
         "ZGxUXLWSGkCv": {
           "name": "Sombrio Aprimorado",
-          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
+          "description": "Se a maioria dos modelos nesta unidade tiver Sombrio, inimigos que a atirem ou carreguem sempre sofrem -4\"/-2\" de alcance ao mirar neles por Sombrio (em vez de apenas desde que não tenham ativado e se movido durante sua ativação)."
         },
         "h_TEDAiM7Cy-": {
           "name": "Bucaneiro",
@@ -35532,7 +35532,7 @@
         },
         "Spirit Vines::Pick one enemy unit within 18\" in line of sight in any direction, which takes 4 hits with AP(1) and Smash.": {
           "name": "Vinhas Espirituais",
-          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão em qualquer direção, que sofrer... que sofre 4 acertos com PA(1) e Esmagar."
+          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão em qualquer direção, que sofre 4 acertos com PA(1) e Esmagar."
         },
         "Tree Stomp::Pick one enemy model within 18\" in line of sight in any direction, which takes 1 hit with AP(4). This effect is resolved as if the target was a unit of [1].": {
           "name": "Pisotada de Árvore",
@@ -35692,7 +35692,7 @@
         },
         "Blade Storm::Pick one enemy unit within 24\" in line of sight in any direction, which takes 6 hits with Lacerate.": {
           "name": "Tempestade de Lâminas",
-          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão em qualquer direção, que sofre 6 acertos com Lacrar."
+          "effect": "Escolha uma unidade inimiga a até 24\" na linha de visão em qualquer direção, que sofre 6 acertos com Lacerar."
         },
         "Dark Isle Spirit::Pick one friendly unit within 12\", which gets Enhanced Harassing once (next time the effect would apply).": {
           "name": "Espírito da Ilha Escura",
@@ -35756,7 +35756,7 @@
         },
         "Spirit Wind::Pick one friendly unit within 12\", which gets Rapid Rush once (next time the effect would apply).": {
           "name": "Vento Espiritual",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Rápido uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Corrida Rápida uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Choking Fog::Pick up to two enemy units within 9\", which take 4 hits each.": {
           "name": "Névoa Entorpecedora",
@@ -35816,7 +35816,7 @@
         },
         "Shock Attack::Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Unstoppable on their weapons when shooting against once (next time the effect would apply).": {
           "name": "Ataque de Choque",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão em qualquer direção, contra as quais unidades aliadas recebem Unstoppable em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão em qualquer direção, contra as quais unidades aliadas recebem Imparável em suas armas ao atirar uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Star Strike::Pick up to three friendly units within 18\", which get Unpredictable Fighter once (next time the effect would apply).": {
           "name": "Golpe Estelar",
@@ -35952,7 +35952,7 @@
         },
         "Rune of Piercing::Pick up to two friendly units within 12\", which get Piercing Marksman once (next time the effect would apply).": {
           "name": "Runa da Perfuração",
-          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Tiro Perfurante uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades aliadas a até 12\", que recebe Atirador Perfurante uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Barbed Chains::Pick one enemy unit within 24\" in line of sight in any direction, which takes 6 hits.": {
           "name": "Correntes Farpeadas",
@@ -36076,7 +36076,7 @@
         },
         "Great Trampling::Pick one enemy unit within 12\" in line of sight in any direction, which takes 4 hits with Fragment.": {
           "name": "Grande Pisotada",
-          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão em qualquer direção, que sofre 4 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão em qualquer direção, que sofre 4 acertos com Fragmentação."
         },
         "Ice Maw::Pick one enemy unit within 18\" in line of sight in any direction, which takes 6 hits with AP(2).": {
           "name": "Foice de Gelo",
@@ -36100,7 +36100,7 @@
         },
         "Magic Fists::Pick up to two enemy units within 18\" in line of sight in any direction, which friendly units gets Rending on their weapons in melee against once (next time the effect would apply).": {
           "name": "Punhos Mágicos",
-          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão em qualquer direção, contra as quais unidades aliadas recebem Dilacerar em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão em qualquer direção, contra as quais unidades aliadas recebem Dilacerante em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Way-Clan Chant::Pick up to three friendly units within 18\", which get Enhanced Ferocious once (next time the effect would apply).": {
           "name": "Canto do Clã",
@@ -36116,7 +36116,7 @@
         },
         "Drain Spirit::Pick up to three friendly units within 18\", which get Unstoppable on its weapons in melee once (next time the effect would apply).": {
           "name": "Dreno de Espírito",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Unstoppable em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebem Imparável em suas armas em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Rapid Ossification::Pick one friendly unit within 12\", which gets Enhanced Ossified once (next time the effect would apply).": {
           "name": "Ossificação Rápida",
@@ -36140,7 +36140,7 @@
         },
         "God-Mother's Frenzy::Pick one friendly unit within 12\", which gets Melee Slayer once (next time the effect would apply).": {
           "name": "Frenesi da Mãe",
-          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha uma unidade aliada a até 12\", que recebe Matador Corpo a Corpo uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Heavenly Strike::Pick up to two enemy units within 6\", which take 4 hits with AP(2) each.": {
           "name": "Descarga Celestial",
@@ -36152,7 +36152,7 @@
         },
         "Magic Skitter-Step::Pick up to three friendly units within 18\", which get Enhanced Scurry once (next time the effect would apply).": {
           "name": "Passo de Corrida",
-          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria uma vez (na próxima vez que o efeito se aplicar)."
+          "effect": "Escolha até três unidades aliadas a até 18\", que recebe Correria Aprimorado uma vez (na próxima vez que o efeito se aplicar)."
         },
         "Fateful Guidance::Pick one friendly unit within 12\", which gets Steadfast once (next time the effect would apply).": {
           "name": "Orientação Fática",
@@ -36228,7 +36228,7 @@
         },
         "Cursed Strike::Pick one enemy unit within 6\", which takes 3 hits with Fragment.": {
           "name": "Golpe Amaldiçoado",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmento."
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com Fragmentação."
         },
         "Dance of Death::Pick up to two friendly units within 12\", which get Teleport once (next time the effect would apply).": {
           "name": "Dança da Morte",
@@ -37220,7 +37220,7 @@
         },
         "-9hC-a1P": {
           "name": "Destruidor em Tandem",
-          "description": "Conta como torreta para fins da regra Ratpack e só pode ser disparada quando recebe modificadores dela."
+          "description": "Conta como torreta para fins da regra Alcatéia e só pode ser disparada quando recebe modificadores dela."
         },
         "3RiVjK31": {
           "name": "Canhão Predador",
