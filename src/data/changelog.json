@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 2, 2026",
+    "datePtBR": "2 de dezembro de 2026",
+    "items": [
+      "**Army Forge update translated:** the `aofs` spells Biting Bat and Lightning Bolt gained the new `on rolls of N` clause (roll as many dice as hits to check those effects), now translated as `Role tantos dados quantos acertos...`. The outdated versions were removed from the dictionary."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge traduzida:** as magias de `aofs` Mordida de Morcego e Relâmpago ganharam a nova cláusula de `rolagens de N` (role tantos dados quantos acertos para verificar esses efeitos), agora traduzida como `Role tantos dados quantos acertos...`. As versões antigas saíram do dicionário."
+    ]
+  },
+  {
     "date": "December 1, 2026",
     "datePtBR": "1 de dezembro de 2026",
     "items": [

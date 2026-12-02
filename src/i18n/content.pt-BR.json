@@ -23937,7 +23937,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-02",
         "system": "aofs"
       },
       "rules": {
@@ -28594,10 +28594,6 @@
           "name": "Fome de Morcego",
           "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Combatente Perfurante uma vez (na próxima vez que o efeito se aplicar)."
         },
-        "Biting Bat::Pick one enemy unit within 6\", which takes 1 hit with Deadly(3) and Hazardous.": {
-          "name": "Mordida de Morcego",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 1 acerto com Mortal(3) e Perigoso."
-        },
         "Pouncing Wolf::Pick one enemy unit within 18\" in line of sight, which takes 6 hits with AP(2).": {
           "name": "Abordagem do Lobo",
           "effect": "Escolha um modelo inimigo a até 18\" na linha de visão, que sofre 6 acertos com PA(2)."
@@ -28741,10 +28737,6 @@
         "Heavenly Guidance::Pick one friendly unit within 12\", which gets Flying once (next time the effect would apply).": {
           "name": "Orientação Celestial",
           "effect": "Escolha uma unidade aliada a até 12\", que recebe Voador uma vez (na próxima vez que o efeito se aplicar)."
-        },
-        "Lightning Bolt::Pick one enemy unit within 18\" in line of sight, which takes 6 hits with AP(1) and Shatter.": {
-          "name": "Relâmpago",
-          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 6 acertos com PA(1) e Estilhaçar."
         },
         "Shock Energy::Pick up to two enemy units within 18\" in line of sight, which friendly units gets Slayer against once (next time the effect would apply).": {
           "name": "Energia de Choque",
@@ -29249,6 +29241,14 @@
         "Swooping Attack::Pick one enemy unit within 18\" in line of sight, which takes 4 hits with Fracture. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
           "name": "Ataque em Mergulho",
           "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 4 acertos com Fratura. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
+        },
+        "Biting Bat::Pick one enemy unit within 6\", which takes 1 hit with Deadly(3) and Hazardous. Roll as many dice as hits to see if \"on rolls of 1\" effects trigger.": {
+          "name": "Mordida de Morcego",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 1 acerto com Mortal(3) e Perigoso. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 1 são acionados."
+        },
+        "Lightning Bolt::Pick one enemy unit within 18\" in line of sight, which takes 6 hits with AP(1) and Shatter. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
+          "name": "Relâmpago",
+          "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 6 acertos com PA(1) e Estilhaçar. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
         }
       },
       "items": {
