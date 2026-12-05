@@ -9,7 +9,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 3,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-05",
         "system": "gff"
       },
       "rules": {
@@ -107,7 +107,7 @@
         },
         "aogQZcOOQrDI": {
           "name": "Transporte",
-          "description": "Pode transportar até X modelos aliados com Resistência(3), ou Heróis com Resistência até 18. Não-Heróis com Resistência até 9 ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem ficar a até 2\" do transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro e fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
+          "description": "Pode transportar até X modelos aliados com Resistência(3), ou Heróis com Resistência até 18. Não-Heróis com Resistência até 9 ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem entrar em contato com o transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro e fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
         },
         "ayuikxkmDOmq": {
           "name": "Aura de Alcance Versátil",
@@ -7553,7 +7553,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 2,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-05",
         "system": "gf"
       },
       "rules": {
@@ -7911,7 +7911,7 @@
         },
         "aogQZcOOQrDI": {
           "name": "Transporte",
-          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem ficar a até 2\" do transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
+          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem entrar em contato com o transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
         },
         "arJNSXC8F_Oa": {
           "name": "Penalidade de Desajeitamento",
@@ -17022,7 +17022,7 @@
         "armyId": "qtuyeoRfXKlNflK0",
         "gameSystem": 4,
         "book": "Wood Elves",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-05",
         "system": "aof"
       },
       "rules": {
@@ -17392,7 +17392,7 @@
         },
         "aogQZcOOQrDI": {
           "name": "Transporte",
-          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem ficar a até 2\" do transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
+          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem entrar em contato com o transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
         },
         "arJNSXC8F_Oa": {
           "name": "Penalidade de Desajeitamento",
@@ -23937,7 +23937,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-12-02",
+        "collectedAt": "2026-12-05",
         "system": "aofs"
       },
       "rules": {
@@ -24051,7 +24051,7 @@
         },
         "aogQZcOOQrDI": {
           "name": "Transporte",
-          "description": "Pode transportar até X modelos aliados com Resistência(3), ou Heróis com Resistência até 18. Não-Heróis com Resistência até 9 ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem ficar a até 2\" do transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro e fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
+          "description": "Pode transportar até X modelos aliados com Resistência(3), ou Heróis com Resistência até 18. Não-Heróis com Resistência até 9 ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem entrar em contato com o transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro e fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
         },
         "c45Fw0D2oGOk": {
           "name": "Contra-Ataque",
@@ -29912,7 +29912,7 @@
         "armyId": "TjNtGnCDVts3l3ER",
         "gameSystem": 6,
         "book": "War Disciples",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-05",
         "system": "aofr",
         "collections": [
           {
@@ -30233,7 +30233,7 @@
         },
         "aogQZcOOQrDI": {
           "name": "Transporte",
-          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem ficar a até 2\" do transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
+          "description": "Pode transportar até X modelos aliados ou Heróis com Resistência(6), e não-Heróis com Resistência(3), que ocupam 3 espaços cada. Transportes podem ser posicionados com unidades dentro, e unidades podem entrar ou sair usando qualquer ação de movimento: para entrar, devem entrar em contato com o transporte; para sair, devem ficar totalmente a até 6\" dele. Unidades dentro ou fora de transportes não podem escolher umas às outras como alvo, mas podem escolher o próprio transporte como alvo. Quando um transporte é destruído, as unidades dentro devem fazer um Teste de Terreno Perigoso, ficam Abaladas e devem ser colocadas totalmente a até 6\" do transporte antes que ele seja removido."
         },
         "c45Fw0D2oGOk": {
           "name": "Contra-Ataque",
@@ -37034,7 +37034,7 @@
         "armyId": "aWr-VySOga3Icowr",
         "gameSystem": 11,
         "book": "Machine Cults",
-        "collectedAt": "2026-12-01",
+        "collectedAt": "2026-12-05",
         "system": "gfwf"
       },
       "rules": {

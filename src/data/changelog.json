@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 5, 2026",
+    "datePtBR": "5 de dezembro de 2026",
+    "items": [
+      "**Army Forge update translated:** the **Transport** rule changed in `gff`, `gf`, `aof`, `aofs` and `aofr` — units now enter transports by getting in contact instead of staying within 2\". The pt-BR text was updated in all five systems."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge traduzida:** a regra **Transporte** mudou em `gff`, `gf`, `aof`, `aofs` e `aofr` — agora as unidades entram em contato para entrar no transporte, em vez de ficarem a até 2\". O texto em pt-BR foi atualizado nos cinco sistemas."
+    ]
+  },
+  {
     "date": "December 2, 2026",
     "datePtBR": "2 de dezembro de 2026",
     "items": [
