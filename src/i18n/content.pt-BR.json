@@ -17022,7 +17022,7 @@
         "armyId": "qtuyeoRfXKlNflK0",
         "gameSystem": 4,
         "book": "Wood Elves",
-        "collectedAt": "2026-12-05",
+        "collectedAt": "2026-12-09",
         "system": "aof"
       },
       "rules": {
@@ -22418,6 +22418,9 @@
         },
         "St8x6mX_": {
           "name": "Clava Devastadora"
+        },
+        "vhtYrGBj": {
+          "name": "Machados de Ferro Duplos"
         }
       },
       "spells": {
@@ -23937,7 +23940,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-12-05",
+        "collectedAt": "2026-12-09",
         "system": "aofs"
       },
       "rules": {
@@ -28251,6 +28254,12 @@
         },
         "St8x6mX_": {
           "name": "Clava Devastadora"
+        },
+        "q6GujM6F": {
+          "name": "Garras de Plataforma de Aranha"
+        },
+        "vhtYrGBj": {
+          "name": "Machados de Ferro Duplos"
         }
       },
       "spells": {
@@ -29912,7 +29921,7 @@
         "armyId": "TjNtGnCDVts3l3ER",
         "gameSystem": 6,
         "book": "War Disciples",
-        "collectedAt": "2026-12-05",
+        "collectedAt": "2026-12-09",
         "system": "aofr",
         "collections": [
           {
@@ -35515,6 +35524,9 @@
         },
         "St8x6mX_": {
           "name": "Clava Devastadora"
+        },
+        "vhtYrGBj": {
+          "name": "Machados de Ferro Duplos"
         }
       },
       "spells": {
