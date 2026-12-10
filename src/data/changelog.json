@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 10, 2026",
+    "datePtBR": "10 de dezembro de 2026",
+    "items": [
+      "**Army Forge update translated:** 149 rule descriptions changed across `gff`, `gf`, `aof`, `aofs` and `aofr` (28 unique texts). The condition now reads that the bonus applies as long as, during this round, the unit hasn't activated yet or activated but didn't move during its activation — previously it said it hadn't activated and moved. `gfwf` had no changes."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge traduzida:** 149 descrições de regras mudaram em `gff`, `gf`, `aof`, `aofs` e `aofr` (28 textos únicos). A condição agora diz que o bônus vale desde que, neste round, a unidade ainda não tenha ativado ou tenha ativado mas não tenha se movido durante sua ativação — antes dizia que não tinha ativado e se movido. `gfwf` não teve mudanças."
+    ]
+  },
+  {
     "date": "December 9, 2026",
     "datePtBR": "9 de dezembro de 2026",
     "items": [
