@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 11, 2026",
+    "datePtBR": "11 de dezembro de 2026",
+    "items": [
+      "**Army Forge update synced:** `Precise` and `Imprecise` now say `+1/-1 to hit rolls` (instead of `to hit`) in `gff`, `gf`, `aof`, `aofs` and `aofr`. The pt-BR translations already used the equivalent wording, so only the English reference was updated."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge sincronizada:** `Preciso` e `Impreciso` agora dizem `+1/-1 nas rolagens para acertar` (em vez de apenas `para acertar`) em `gff`, `gf`, `aof`, `aofs` e `aofr`. As traduções pt-BR já usavam a redação equivalente, então apenas a referência inglesa foi atualizada."
+    ]
+  },
+  {
     "date": "December 10, 2026",
     "datePtBR": "10 de dezembro de 2026",
     "items": [
