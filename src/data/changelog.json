@@ -3,6 +3,16 @@
     "date": "December 11, 2026",
     "datePtBR": "11 de dezembro de 2026",
     "items": [
+      "**Spells fixed for `Caster Group` units:** the relay now treats units with the `Caster Group` rule as casters, so lists such as Age of Fantasy Skirmish Human Empire show their army spells again."
+    ],
+    "itemsPtBR": [
+      "**Magias corrigidas para unidades com `Caster Group`:** o relay agora considera conjuradoras as unidades com a regra `Caster Group`, então listas como Human Empire de Age of Fantasy Skirmish voltam a exibir as magias do exército."
+    ]
+  },
+  {
+    "date": "December 11, 2026",
+    "datePtBR": "11 de dezembro de 2026",
+    "items": [
       "**Army Forge update synced:** `Precise` and `Imprecise` now say `+1/-1 to hit rolls` (instead of `to hit`) in `gff`, `gf`, `aof`, `aofs` and `aofr`. The pt-BR translations already used the equivalent wording, so only the English reference was updated."
     ],
     "itemsPtBR": [

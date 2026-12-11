@@ -126,9 +126,14 @@ async function fetchCommonRules(gameSystem: string | undefined): Promise<RuleLik
   }
 }
 
+// O Army Forge nem sempre escreve "Caster" na unidade: em Age of Fantasy
+// Skirmish (e em alguns heróis de Fantasia) o conjurador vem como
+// "Caster Group(1)", que conta como Caster(1). Aceita as duas formas.
 function hasCasterRule(rules: RuleLike[] | undefined): boolean {
   if (!Array.isArray(rules)) return false;
-  return rules.some((rule) => rule.name === 'Caster' || hasCasterRule(rule.content));
+  return rules.some(
+    (rule) => /^Caster\b/.test(rule.name ?? '') || hasCasterRule(rule.content),
+  );
 }
 
 function unitHasCaster(unit: UnitLike): boolean {
