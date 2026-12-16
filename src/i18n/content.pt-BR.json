@@ -9,7 +9,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 3,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "gff"
       },
       "rules": {
@@ -74,7 +74,7 @@
           "description": "Se uma unidade onde a maioria dos modelos tem esta regra estiver Abalada no início da rodada, role um dado. Em 4+ deixa de estar Abalada."
         },
         "74RjQ1k41DoO": {
-          "name": "Armadura",
+          "name": "Defesa",
           "description": "Conta como tendo Defesa X+."
         },
         "8Ck9GAwUK824": {
@@ -212,10 +212,6 @@
         "RDFhn43ktRx8": {
           "name": "Aura de Corrida Rápida",
           "description": "A unidade deste modelo e até 2 unidades aliadas escolhidas antes do início do jogo recebem Corrida Rápida. Se este modelo for morto, os modelos escolhidos que estiverem em campo perdem a regra."
-        },
-        "s6MgSfmgylXU": {
-          "name": "Defesa",
-          "description": "Este modelo recebe +X nas rolagens de Defesa."
         },
         "T08VkBuVmNZ_": {
           "name": "Herói",
@@ -7553,7 +7549,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 2,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "gf"
       },
       "rules": {
@@ -7778,7 +7774,7 @@
           "description": "Se uma unidade onde a maioria dos modelos tem esta regra estiver Abalada no início da rodada, role um dado. Em 4+ deixa de estar Abalada."
         },
         "74RjQ1k41DoO": {
-          "name": "Armadura",
+          "name": "Defesa",
           "description": "Conta como tendo Defesa X+."
         },
         "7F4391rzKx2g": {
@@ -8808,10 +8804,6 @@
         "s4lagBUlnsUE": {
           "name": "Crescimento Perfurante",
           "description": "Coloque 1 marcador nesta unidade no início de cada rodada se ela estiver em campo e não estiver Abalada, até o máximo de 4 marcadores. Para cada 2 marcadores, os modelos com esta regra nesta unidade recebem PA(+1) em suas armas."
-        },
-        "s6MgSfmgylXU": {
-          "name": "Defesa",
-          "description": "Este modelo recebe +X nas rolagens de Defesa."
         },
         "S8IZt-d0Sgwk": {
           "name": "Névoa da Máquina",
@@ -17022,7 +17014,7 @@
         "armyId": "qtuyeoRfXKlNflK0",
         "gameSystem": 4,
         "book": "Wood Elves",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "aof"
       },
       "rules": {
@@ -17255,7 +17247,7 @@
           "description": "Este modelo e a sua unidade recebem Legião Real Aprimorada."
         },
         "74RjQ1k41DoO": {
-          "name": "Armadura",
+          "name": "Defesa",
           "description": "Conta como tendo Defesa X+."
         },
         "7d9yvTiP6UR5": {
@@ -18217,10 +18209,6 @@
         "rVZfbTlIyt7L": {
           "name": "Aura de Atirador de Ataque e Fuga",
           "description": "Este modelo e a sua unidade recebem Atirador de Ataque e Fuga."
-        },
-        "s6MgSfmgylXU": {
-          "name": "Defesa",
-          "description": "Este modelo recebe +X nas rolagens de Defesa."
         },
         "sCmjgdwkLiGT": {
           "name": "Combatente Predador",
@@ -23940,7 +23928,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "aofs"
       },
       "rules": {
@@ -24017,7 +24005,7 @@
           "description": "Pode ser deixada de lado antes do posicionamento. No início de qualquer rodada após a primeira, pode ser posicionada em qualquer lugar a mais de 9\" das unidades inimigas. Os jogadores alternam o posicionamento de unidades com Emboscada, começando pelo jogador que será o próximo a ativar. Unidades que entram por Emboscada não podem tomar nem contestar objetivos na rodada em que são posicionadas."
         },
         "74RjQ1k41DoO": {
-          "name": "Armadura",
+          "name": "Defesa",
           "description": "Conta como tendo Defesa X+."
         },
         "8Ck9GAwUK824": {
@@ -24207,10 +24195,6 @@
         "rVZfbTlIyt7L": {
           "name": "Aura de Atirador de Ataque e Fuga",
           "description": "A unidade deste modelo e até 2 unidades aliadas escolhidas antes do início do jogo recebem Atirador de Ataque e Fuga. Se este modelo for morto, as unidades escolhidas que estiverem em campo perdem a regra."
-        },
-        "s6MgSfmgylXU": {
-          "name": "Defesa",
-          "description": "Este modelo recebe +X nas rolagens de Defesa."
         },
         "T08VkBuVmNZ_": {
           "name": "Herói",
@@ -29921,7 +29905,7 @@
         "armyId": "TjNtGnCDVts3l3ER",
         "gameSystem": 6,
         "book": "War Disciples",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "aofr",
         "collections": [
           {
@@ -30205,7 +30189,7 @@
           "description": "Pode ser deixada de lado antes do posicionamento. No início de qualquer rodada após a primeira, pode ser posicionada a até 1\" de qualquer borda da mesa, a mais de 9\" das unidades inimigas. Os jogadores alternam o posicionamento de unidades com Emboscada, começando pelo jogador que será o próximo a ativar. Unidades que entram por Emboscada não podem tomar nem contestar objetivos na rodada em que são posicionadas."
         },
         "74RjQ1k41DoO": {
-          "name": "Armadura",
+          "name": "Defesa",
           "description": "Conta como tendo Defesa X+."
         },
         "8Ck9GAwUK824": {
@@ -30403,10 +30387,6 @@
         "rVZfbTlIyt7L": {
           "name": "Aura de Atirador de Ataque e Fuga",
           "description": "Este modelo e a sua unidade recebem Atirador de Ataque e Fuga."
-        },
-        "s6MgSfmgylXU": {
-          "name": "Defesa",
-          "description": "Este modelo recebe +X nas rolagens de Defesa."
         },
         "T08VkBuVmNZ_": {
           "name": "Herói",
@@ -37046,7 +37026,7 @@
         "armyId": "aWr-VySOga3Icowr",
         "gameSystem": 11,
         "book": "Machine Cults",
-        "collectedAt": "2026-12-11",
+        "collectedAt": "2026-12-16",
         "system": "gfwf"
       },
       "rules": {

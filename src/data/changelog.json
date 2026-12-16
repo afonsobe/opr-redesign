@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 15, 2026",
+    "datePtBR": "15 de dezembro de 2026",
+    "items": [
+      "**Army Forge update synced:** the `Armor` rule was renamed to `Defense` in `gff`, `gf`, `aof`, `aofs` and `aofr` (same description: counts as having Defense X+). The old `Defense` rule (+X to Defense rolls) was removed from the API. The pt-BR translation remains `Defesa`."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge sincronizada:** a regra `Armor` foi renomeada para `Defense` em `gff`, `gf`, `aof`, `aofs` e `aofr` (mesma descrição: conta como tendo Defesa X+). A antiga regra `Defense` (+X nas rolagens de Defesa) foi removida da API. A tradução pt-BR continua sendo `Defesa`."
+    ]
+  },
+  {
     "date": "December 11, 2026",
     "datePtBR": "11 de dezembro de 2026",
     "items": [
