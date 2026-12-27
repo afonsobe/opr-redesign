@@ -9,7 +9,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 3,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "gff"
       },
       "rules": {
@@ -6644,10 +6644,6 @@
           "name": "Pulso Perfurante",
           "effect": "Escolha um modelo inimigo a até 24\" na linha de visão, que sofre 3 acertos com PA(4). Este efeito é resolvido como se o alvo fosse uma unidade de [1]."
         },
-        "Wave of Discord::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
-          "name": "Onda de Discórdia",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita. Role tantos dados quantos forem os acertos para ver se os efeitos em resultados de 6 se ativam."
-        },
         "Flame Bots::Pick up to two enemy units within 9\", which take 4 hits each.": {
           "name": "Robôs de Chama",
           "effect": "Escolha até duas unidades inimigas a até 9\", que sofrem 4 acertos cada."
@@ -6788,10 +6784,6 @@
           "name": "Corrupção Mental",
           "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 6 acertos com Surto. Role tantos dados quantos forem os acertos para ver se os efeitos em resultados de 6 se ativam."
         },
-        "Psychic Onslaught::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
-          "name": "Investida Psíquica",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita. Role tantos dados quantos forem os acertos para ver se os efeitos em resultados de 6 se ativam."
-        },
         "Combat Psychosis::Pick one enemy unit within 18\" in line of sight, which friendly units gets Unpredictable Fighter against once (next time the effect would apply).": {
           "name": "Psicose de Combate",
           "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão; contra ela, unidades aliadas recebem Combatente Imprevisível uma vez (na próxima vez que o efeito se aplicar)."
@@ -6887,6 +6879,14 @@
         "Worker's Uprising::Pick up to three friendly units within 18\", which moves +2\" when using Advance actions and +4\" when using Rush/Charge actions once (next time the effect would apply).": {
           "name": "Levante dos Trabalhadores",
           "effect": "Escolha até três unidades aliadas a até 18\", que movem +2\" ao usar ações de Avanço e +4\" ao usar ações de Corrida/Carga uma vez (na próxima vez que o efeito se aplicar)."
+        },
+        "Psychic Onslaught::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap.": {
+          "name": "Investida Psíquica",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita."
+        },
+        "Wave of Discord::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap.": {
+          "name": "Onda de Discórdia",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita."
         }
       },
       "items": {
@@ -7549,7 +7549,7 @@
         "armyId": "i4ZEAmqeFSfAcw3f",
         "gameSystem": 2,
         "book": "Wormhole Daemons",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "gf"
       },
       "rules": {
@@ -17014,7 +17014,7 @@
         "armyId": "qtuyeoRfXKlNflK0",
         "gameSystem": 4,
         "book": "Wood Elves",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "aof"
       },
       "rules": {
@@ -22924,10 +22924,6 @@
           "name": "Putrefação Rápida",
           "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 3 acertos com Dizimar."
         },
-        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
-          "name": "Terror da Colheita",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
-        },
         "Rot Wave::Pick one enemy unit within 18\" in line of sight, which takes 4 hits.": {
           "name": "Onda de Podridão",
           "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 4 acertos."
@@ -23167,6 +23163,10 @@
         "Wrath of the Huntress::Pick one enemy unit within 12\" in line of sight, which takes 4 hits with AP(2).": {
           "name": "Fúria da Caçadora",
           "effect": "Escolha uma unidade inimiga a até 12\" na linha de visão, que sofre 4 acertos com PA(2)."
+        },
+        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap.": {
+          "name": "Terror da Colheita",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita."
         }
       },
       "items": {
@@ -23928,7 +23928,7 @@
         "armyId": "4SBY8ONErd3HUxle",
         "gameSystem": 5,
         "book": "Treasure Hunters",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "aofs"
       },
       "rules": {
@@ -28575,10 +28575,6 @@
           "name": "Dorira Irresistível",
           "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão, contra as quais unidades aliadas recebem Ruína em suas armas ao atacar uma vez (na próxima vez que o efeito se aplicar)."
         },
-        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
-          "name": "Terror da Colheita",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
-        },
         "Vicious Spirits::Pick up to three friendly units within 18\", which get +1 to hit rolls in melee once (next time the effect would apply).": {
           "name": "Espíritos Viciosos",
           "effect": "Escolha até três unidades aliadas a até 18\", que recebe +1 nas rolagens para acertar em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
@@ -29242,6 +29238,10 @@
         "Lightning Bolt::Pick one enemy unit within 18\" in line of sight, which takes 6 hits with AP(1) and Shatter. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
           "name": "Relâmpago",
           "effect": "Escolha uma unidade inimiga a até 18\" na linha de visão, que sofre 6 acertos com PA(1) e Estilhaçar. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
+        },
+        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap.": {
+          "name": "Terror da Colheita",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita."
         }
       },
       "items": {
@@ -29905,7 +29905,7 @@
         "armyId": "TjNtGnCDVts3l3ER",
         "gameSystem": 6,
         "book": "War Disciples",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "aofr",
         "collections": [
           {
@@ -35838,10 +35838,6 @@
           "name": "Dorira Irresistível",
           "effect": "Escolha até duas unidades inimigas a até 18\" na linha de visão em qualquer direção, contra as quais unidades aliadas recebem Ruína em suas armas ao atacar uma vez (na próxima vez que o efeito se aplicar)."
         },
-        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap. Roll as many dice as hits to see if \"on rolls of 6\" effects trigger.": {
-          "name": "Terror da Colheita",
-          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita. Role tantos dados quantos acertos para ver se os efeitos que ocorrem em rolagens de 6 são acionados."
-        },
         "Vicious Spirits::Pick up to three friendly units within 18\", which get +1 to hit rolls in melee once (next time the effect would apply).": {
           "name": "Espíritos Viciosos",
           "effect": "Escolha até três unidades aliadas a até 18\", que recebe +1 nas rolagens para acertar em combate corpo a corpo uma vez (na próxima vez que o efeito se aplicar)."
@@ -36265,6 +36261,10 @@
         "Suffocating Ashes::Pick up to two enemy units within 9\", which take 4 hits each.": {
           "name": "Cinzas Entristecedoras",
           "effect": "Escolha até duas unidades inimigas a até 9\", que sofrem 4 acertos cada."
+        },
+        "Reaping Terror::Pick one enemy unit within 6\", which takes 3 hits with AP(1) and Reap.": {
+          "name": "Terror da Colheita",
+          "effect": "Escolha uma unidade inimiga a até 6\", que sofre 3 acertos com PA(1) e Colheita."
         }
       },
       "items": {
@@ -37026,7 +37026,7 @@
         "armyId": "aWr-VySOga3Icowr",
         "gameSystem": 11,
         "book": "Machine Cults",
-        "collectedAt": "2026-12-16",
+        "collectedAt": "2026-12-27",
         "system": "gfwf"
       },
       "rules": {

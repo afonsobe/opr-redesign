@@ -1,5 +1,15 @@
 [
   {
+    "date": "December 27, 2026",
+    "datePtBR": "27 de dezembro de 2026",
+    "items": [
+      "**Army Forge update translated:** the trailing clause about rolling as many dice as hits for `\"on rolls of 6\"` effects was removed from `Wave of Discord` and `Psychic Onslaught` (`gff`) and `Reaping Terror` (`aof`, `aofs`, `aofr`). The pt-BR translations were updated accordingly."
+    ],
+    "itemsPtBR": [
+      "**Atualização do Army Forge traduzida:** a cláusula final sobre rolar tantos dados quantos os acertos para efeitos `\"em rolagens de 6\"` foi removida de `Onda de Discórdia` e `Investida Psíquica` (`gff`) e `Terror da Colheita` (`aof`, `aofs`, `aofr`). As traduções pt-BR foram ajustadas."
+    ]
+  },
+  {
     "date": "December 15, 2026",
     "datePtBR": "15 de dezembro de 2026",
     "items": [
